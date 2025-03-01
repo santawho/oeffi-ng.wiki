@@ -6,7 +6,7 @@ This is a fork of **Öffi – The King of Public Transit!** from https://gitlab.
 including delays and replacement bus service for more and more transport authorities in Europe and beyond.
 
 **A lot of new features** have been added in this fork and continue to be added. Stay tuned!
-See details in the [English](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-(English)).
+See details in [English](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-(English)).
 
 [Liste der Änderungen für **deutsche** Anwender](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-(Deutsch)) (Change list for German users)
 
@@ -24,3 +24,18 @@ See details in the [English](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi
 1. Start the app. If a new version is available, you will be asked to download the updated APK file.
 2. Click "Ok" to proceed with the download.
 3. Open the downloaded file in order to run the update. Follow the prompts and accept the risk.
+
+
+## Download, Installation, Update (Deutsch)
+
+### Erstmalige Installation
+
+1. Öffne diese Seite auf deinem Handy.
+2. Lade die APK Datei herunter durch [Klick auf diesen Link](https://github.com/santawho/oeffi-ng/releases/latest/download/oeffi-ng.apk).
+3. Öffne die heruntergeladene Datei um sie zum ersten Mal zu installieren. Folge den Anweisungen und akzeptiere das Risiko.
+
+### Update
+
+1. Starte die App Wenn eine neue Version verfügbar ist, wirst du gefragt, ob du die neue APK Datei herunterladen möchtest.
+2. Klicke "Ok" um mit dem Download fortzufahren.
+3. Öffne die heruntergeladene Datei um sie zum ersten Mal zu installieren. Folge den Anweisungen und akzeptiere das Risiko.
