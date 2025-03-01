@@ -11,7 +11,7 @@ See details in [English](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-
 [Liste der Änderungen für **deutsche** Anwender](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-(Deutsch)) (Change list for German users)
 
 
-## Download, Install, Update
+## Download, Install, Update (English)
 
 ### Installing for the first time
 
@@ -31,7 +31,7 @@ See details in [English](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-
 ### Erstmalige Installation
 
 1. Öffne diese Seite auf deinem Handy.
-2. Lade die APK Datei herunter durch [Klick auf diesen Link](https://github.com/santawho/oeffi-ng/releases/latest/download/oeffi-ng.apk).
+2. Lade die APK Datei herunter durch [Klicke auf diesen Link](https://github.com/santawho/oeffi-ng/releases/latest/download/oeffi-ng.apk).
 3. Öffne die heruntergeladene Datei um sie zum ersten Mal zu installieren. Folge den Anweisungen und akzeptiere das Risiko.
 
 ### Update
