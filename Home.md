@@ -6,7 +6,10 @@ This is a fork of **Öffi – The King of Public Transit!** from https://gitlab.
 including delays and replacement bus service for more and more transport authorities in Europe and beyond.
 
 **A lot of new features** have been added in this fork and continue to be added. Stay tuned!
-See details in the [Wiki](https://github.com/santawho/oeffi-ng/wiki).
+See details in the [English](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-(English)).
+
+[Liste der Änderungen für deutsche Anwender](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-(Deutsch)) (Change list for German users)
+
 
 ## Download, Install, Update
 
