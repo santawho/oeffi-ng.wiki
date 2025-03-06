@@ -1,61 +1,126 @@
-Dies ist eine erweiterte Version der Android-App *Öffi -- Der König des Fahrplandschungels* (siehe <https://oeffi.schildbach.de/> und <https://gitlab.com/oeffi/oeffi>) von Andreas Schildbach, die folgende Änderungen gegenüber <https://oeffi.schildbach.de/changelog_de.html> enthält:
+Dies ist eine erweiterte Version der Android-App *Öffi -- Der König des Fahrplandschungels* (
+siehe <https://oeffi.schildbach.de/> und <https://gitlab.com/oeffi/oeffi>) von Andreas Schildbach,
+die folgende Änderungen gegenüber <https://oeffi.schildbach.de/changelog_de.html> enthält:
 
--   Zusätzlicher Provider „Deutsche Bahn Web)" verwendet einen weiteren API-Endpunkt. Dieser scheint aktuell ein paar vorteilhafte Unterschiede zu Movas zu haben.
--   Früherer Provider „Deutsche Bahn" heißt jetzt „Deutsche Bahn (HAFAS)", funktioniert aber nicht mehr, weil der API-Endpunkt abgeschaltet wurde. (Derzeit zur Entwicklung noch enthalten).
--   Der neue Provider „Deutsche Bahn" (mit dem neuen API-Endpunkt) heißt jetzt „Deutsche Bahn (Movas)"
--   Unter dem Namen „Deutsche Bahn" ist ein Meta-Provider, der einen der „Deutsche Bahn (xxx)" Provider verwendet, derzeit den „Deutsche Bahn (Web)". Der aus dem Standard-Release von Öffi bekannte Provider „Deutsche Bahn" ist unter „Deutsche Bahn (2)" in Öffi NG verfügbar, hier auch in der Variante „Regional".
--   neue Netzwerk-Provider „Deutsche Bahn Regional (xxx)" mit Optimierungen zur Nutzung des Regionalverkehrs. Gibt es für alle 3 API-Varianten.
--   bei „DB Regional" ist der Fernverkehr per Voreinstellung nicht aktiv, kann aber hinzugewählt werden. Damit kommen automatisch Verbindungen für das Deutschland-Ticket.
--   neue Netzwerk-Provider „Deutschland-Ticket" ist ein Alias für „DB Regional". Bei der ersten Installation der Anwendung wird nun nicht mehr gefragt, welcher Provider verwendet werden soll, sondern es wird dieser automatisch verwendet.
--   die bisherigen Provider „Deutsche Bahn (xxx)" sind wie gehabt verfügbar und haben den Fokus weiterhin auf Fernverkehr.
--   Ein paar Korrekturen am Provider „Deutsche Bahn (Movas)".
--   bei „DB Regional (HAFAS)" (wenn der grundsätzlich noch funktionieren würde) werden Regionalbahnen mit Liniennummer und nicht wie bisher (oder jetzt weiterhin bei „DB Fern") mit Fahrtnummern angezeigt, so wie es auch in anderen Anzeigen z.B. am Bahnsteig gemacht wird. Bei den neuen Varianten (Movas und Web) ist dies auch bei der Fernverkehrsvariante der Fall.
--   bei HAFAS-basierten Providern (u.a. „DB Regional (HAFAS)", wenn der grundsätzlich noch funktionieren würde) werden die textuellen Zusatzinfos (wieder?) angezeigt. Das ist ggf. mal durch einen API-Change verloren gegangen.
--   Es werden alle Zusatzinfos angezeigt
--   Die Texte werden formatiert, z.B. mit Überschriften
--   Die Sprache der Texte (Störungsmeldungen etc.) bei HAFAS-basierten Providern wird gemäß der Einstellung der App geladen, d.h. Deutsch bei deutschen Geräten und sonst Englisch als Default wie bisher. Bei den neuen „Deutsche Bahn" Providern werden sogar mehr Sprachen unterstützt.
--   Links zu den Zusatzinfos sind klickbar und öffnen die Seite im Browser
--   In den Popup-Menüs zu Stationen gibt es den Punkt „Infoseite öffnen„, falls der Provider einen Link bereitstellt. Damit wird im Web-Browser weitere Information über den Bahnhof angezeigt. Bisher nur bei „Deutsche Bahn (Web und Movas)".
--   Sowohl in der Trip-Details-Ansicht, als auch in der Abfahrtsliste, kann man auf die Liniennummer klicken. Damit wird der gesamte Zuglauf angezeigt (a.k.a. Journey-Anzeige), sofern der Provider dies unterstützt. Bisher bei „Deutsche Bahn (Web und Movas)" und HAFAS-basierten Providern. Die Implementierung für EFA-basierte Provider sollte noch ausführlich getestet werden, weil die API-Varianten im Feld sehr unterschiedlich sind.
--   In der Trip-Übersicht ist nun der Reload-Button voll wirksam.
--   In der Trip-Übersicht werden nun zusätzlich relative (verbleibende) Zeiten und die Gleise für den Fahrtantritt angezeigt.
--   In der Trip-Übersicht wird eine zusätzliche Zeitlinie in blau angezeigt, wenn mit einer anderen Zeit als der aktuellen gesucht wurde. Weiterhin werden die Zeitangaben an den Linien teils am rechten Rand eingeblendet, um die Überdeckung mit den Verbindungen zu vermeiden.
--   In der Trip-Details-Ansicht gibt es für jeden Übergang eine textuelle Anschlussbewertung. Dadurch muss der Nutzer nicht selbst die vielen Zeiten rechnerisch in Beziehung setzen.
--   In der Trip-Details-Ansicht werden abgestufte Hintergrundfarben verwendet, um Fahrten und Übergänge sowie den zeitlich aktuellen Abschnitt hervorzuheben.
--   In der Trip-Details-Ansicht wird die verbleibende Restzeit des aktuellen Abschnitts angezeigt.
--   Wenn man in der Trip-Details-Ansicht auf die verbleibende Restzeit klickt, wird in großen Buchstaben (für Halb-Blinde lesbar) die nächste Navigationsanweisung angezeigt.
--   In Trip-Details werden geänderte Gleise hervor gehoben.
--   In der Liste der früheren Verbindungsanfragen wird auch die Via-Station gespeichert.
--   Im Kontextmenü der Stationen in der Trip-Details-Ansicht gibt es den neuen Punkt „Verbindung über hier„.
--   Fix: Gehzeiten für den Provider VRS werden jetzt korrekt behandelt.
--   Der Produktfilter wird pro Netzwerk gespeichert. Dieser wird nun auch bei der Verbindungssuche geladen und gespeichert. Auch bei Abfahrtsanzeige einer einzelnen Station wird er berücksichtigt.
--   Launcher Verknüpfungen können nun pro Station nicht nur zur Verbindungssuche dorthin erstellt werden, sondern auch zum Anzeigen der Abfahrten.
--   Im Hauptmenü gibt es den zusätzlichen Punkt „Haltestellen-Favoriten„. Damit öffnen sich diese, ohne dass man durch die Suche und Anzeige der nahegelegenen Haltestelle gehen muss.
--   In der Anzeige der nahegelegenen Haltestellen muss zum Wechsel zu den Favoriten nicht mehr das Menü mit nur einem Menüpunkt geöffnet werden.
--   In der Auswahl der Favoriten gibt es jetzt die Möglichkeit, einen neuen Favoriten anzulegen. und dafür nach einer Station zu suchen.
--   Auch Adressen können jetzt als Favorit gespeichert werden.
--   In der Anzeige der Abfahrten einer Haltestelle gibt es die neuen Buttons „Lade frühere" und „Lade spätere" , um spätere bzw. frühere Abfahrten hinzuzufügen.
--   Neue Funktion: Ermittlung alternativer Verbindung:
-    -   In der Übersicht der gefundenen Verbindungen gibt es, sofern vom Netzwerkanbieter unterstützt, einen neuen Button „Suche Plus". Der Button kann verwendet werden, wenn er sichtbar und nicht grau ist. Es wird dann jeweils eine Suche durchgeführt. Ist der Button danach wieder aktiv, so kann eine weitere Suchstufe damit ausgelöst werden.
-    -   In jeder Suchstufe werden weitere Verbindungen ermittelt. Neu gefundene Verbindungen werden zur Unterscheidung mit einer Farbe hinterlegt. Die vom Netzwerk vorgeschlagenen werden rot hinterlegt, frühere und spätere Verbindungen grau.
-    -   In den ersten Stufen wird nach alternativen Zubringern zum ersten Umstieg gesucht. Dadurch werden Verbindungen gesucht, bei denen man zur gleichen Zeit ankommt, aber früher losfährt. Die Wartezeit wird dadurch vom Startbahnhof zum ersten Umstieg verschoben. Dadurch wird der Anschluss besser erreicht. Diese Verbindungen sind grün hinterlegt.
-    -   In weiteren Stufen werden Verbindungen mit längeren Umsteigezeiten (bis derzeit maximal 30 Minuten) gesucht. Dadurch werden neue, bisher nicht sichtbare, Verbindungsvarianten gefunden. Diese Verbindungen sind blau hinterlegt.
-    -   Weitere Verbesserungen des Algorithmus können zukünftig implementiert werden.
--   neue Anwendungsfunktion „Navigator" :
-    -   eine Verbindung kann zur Navigation verwendet werden. Dazu gibt es in den Verbindungsdetails einen neuen Button, der die Navigation für die Verbindung startet.
-    -   es können mehrere Verbindung gleichzeitig in eigenen Navigations-„Fenstern" geöffnet werden. Über den Task-Wechsler von Android kann zwischen diesen gewechselt werden.
-    -   Der Navigator sieht aus wie eine Trip-Details-Anzeige, jedoch mit roter Aktionsleiste, ist aber interaktiv.
-    -   Es gibt dort einen Refresh-Button, mit dem die Fahrtabschnitte neu vom Netzwerk geladen und dadurch aktualisiert werden.
-    -   Im Menü an den Namen einer jedem durchfahrenen Station gibt es einen neuen Menüpunkt „Alternative Verbindung von hier„. Damit wird eine neue Trip-Suche geöffnet von dieser Station mit der dort erwarteten Ankunftszeit. In der Regel wird der schon geplante Zug erneut gefunden und mit einem roten Rahmen markiert. Man kann nun die neuen Verbindungsvorschläge untersuchen und ggf. eine weitere Navigation auf der alternativen Route starten. Es sind dann 2 Navigator-Fenster geöffnet und man kann dasjenige später schließen, auf dessen Route man definitiv nicht mehr fährt.
-    -   Der Navigator wird auch auf dem Sperrbildschirm angezeigt. Dabei wird automatisch auf die Anzeige der nächsten Navigationsanweisung geschaltet.
-    -   Um den Navigator zu beenden muss der Clear-Button (Kreuz-Symbol) verwendet werden.
-    -   Neben dem Navigationsfenster wird eine permanente Benachrichtigung erzeugt.
-        -   Diese wird im Hintergrund mit neuen Daten vom Fahrplan-Provider erneuert.
-        -   Das Aussehen entspricht der Anzeige der nächsten Aktion im Navigationsfenster
-        -   Wenn sich die erwartete Zeit oder das Abfahrtsgleis ändert, sowie 6 und 2 Minuten vor der erwarteten Zeit wird ein Signalton abgespielt. Dieser kann über die Android-Einstellungen angepasst werden.
-    -   mehr Funktionen in Zukunft geplant.
--   In „Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle APK zum Update heruntergeladen werden kann. Weiterhin werden dort andere Links angepasst, wenn erforderlich.
--   Korrekturen an bestehender Funktionalität, wo Probleme aufgefallen sind.
--   [für Entwickler: ein zusätzliches Projekt-Setup (u.a. aktuelles Gradle), wodurch die Anwendung mit Android Studio entwickelt werden kann.]
+- **Zusätzlicher Provider "Deutsche Bahn Web)"** verwendet einen weiteren API-Endpunkt. Dieser
+  scheint aktuell ein paar vorteilhafte Unterschiede zu Movas zu haben.
+- Früherer Provider "Deutsche Bahn" heißt jetzt "Deutsche Bahn (HAFAS)", funktioniert aber nicht
+  mehr, weil der API-Endpunkt abgeschaltet wurde. (Derzeit zur Entwicklung noch enthalten).
+- Der neue Provider "Deutsche Bahn" (mit dem neuen API-Endpunkt) heißt jetzt "Deutsche Bahn (Movas)"
+- Unter dem Namen **"Deutsche Bahn" ist ein Meta-Provider**, der einen der "Deutsche Bahn (xxx)"
+  Provider verwendet, derzeit den "Deutsche Bahn (Web)". Der aus dem Standard-Release von Öffi
+  bekannte Provider "Deutsche Bahn" ist unter "**Deutsche Bahn (2)**" in Öffi NG verfügbar, hier
+  auch in der Variante "Regional".
+- **neue Netzwerk-Provider "Deutsche Bahn Regional (xxx)"** mit Optimierungen zur Nutzung des
+  Regionalverkehrs. Gibt es für alle 3 API-Varianten.
+- **bei "DB Regional" ist der Fernverkehr per Voreinstellung nicht aktiv**, kann aber hinzugewählt
+  werden. Damit kommen automatisch Verbindungen für das **Deutschland-Ticket**.
+- **neue Netzwerk-Provider "Deutschland-Ticket"** ist ein Alias für "DB Regional". Zudem wird hier
+  eine neue Suchfunktion der DB verwendet. Bei der ersten Installation der Anwendung wird nun nicht
+  mehr gefragt, welcher Provider verwendet werden soll, sondern es wird dieser automatisch
+  verwendet.
+- die bisherigen **Provider "Deutsche Bahn (xxx)"** sind wie gehabt verfügbar und haben den **Fokus
+  ** weiterhin auf **Fernverkehr**.
+- Ein paar **Korrekturen** am Provider "Deutsche Bahn (Movas)".
+- bei "DB Regional (HAFAS)" (wenn der grundsätzlich noch funktionieren würde) werden Regionalbahnen
+  mit Liniennummer und nicht wie bisher (oder jetzt weiterhin bei "DB Fern") mit Fahrtnummern
+  angezeigt, so wie es auch in anderen Anzeigen z.B. am Bahnsteig gemacht wird. Bei den neuen
+  Varianten (Movas und Web) ist dies auch bei der Fernverkehrsvariante der Fall.
+- bei HAFAS-basierten Providern (u.a. "DB Regional (HAFAS)", wenn der grundsätzlich noch
+  funktionieren würde) **werden die textuellen Zusatzinfos (wieder?) angezeigt**. Das ist ggf. mal durch
+  einen API-Change verloren gegangen.
+- Es werden **alle Zusatzinfos angezeigt**.
+- Die **Texte werden formatiert**, z.B. mit Überschriften
+- Die **Sprache der Texte** (Störungsmeldungen etc.) bei HAFAS-basierten Providern wird gemäß der
+  Einstellung der App geladen, d.h. Deutsch bei deutschen Geräten und sonst Englisch als Default wie
+  bisher. Bei den neuen "**Deutsche Bahn**" Providern werden sogar **mehr Sprachen** unterstützt.
+- **Links zu den Zusatzinfos sind klickbar** und öffnen die Seite im Browser
+- In den Popup-Menüs zu **Stationen** gibt es den Punkt "**Infoseite öffnen**", falls der Provider einen
+  Link bereitstellt. Damit wird im Web-Browser weitere Information über den Bahnhof angezeigt.
+  Bisher nur bei "Deutsche Bahn (Web und Movas)".
+- Sowohl in der Trip-Details-Ansicht, als auch in der Abfahrtsliste, kann man auf die **Liniennummer
+  klicken**. Damit wird der **gesamte Zuglauf angezeigt** (a.k.a. Journey-Anzeige), sofern der Provider
+  dies unterstützt. Bisher bei "Deutsche Bahn (Web und Movas)" und HAFAS-basierten Providern. Die
+  Implementierung für EFA-basierte Provider sollte noch ausführlich getestet werden, weil die
+  API-Varianten im Feld sehr unterschiedlich sind.
+- In der **Trip-Übersicht** ist nun der **Reload-Button** voll wirksam.
+- In der **Trip-Übersicht** werden nun zusätzlich **relative (verbleibende) Zeiten**
+  und die **Gleise** für den Fahrtantritt angezeigt.
+- In der Trip-Übersicht wird eine zusätzliche **Zeitlinie in blau** angezeigt, wenn mit einer anderen
+  Zeit als der aktuellen gesucht wurde. Weiterhin werden die Zeitangaben an den Linien teils am
+  rechten Rand eingeblendet, um die Überdeckung mit den Verbindungen zu vermeiden.
+- In der Trip-Details-Ansicht gibt es für jeden Übergang eine **textuelle Anschlussbewertung**. Dadurch
+  muss der Nutzer nicht selbst die vielen Zeiten rechnerisch in Beziehung setzen.
+- In der Trip-Details-Ansicht werden **abgestufte Hintergrundfarben** verwendet, um Fahrten und
+  Übergänge sowie den zeitlich aktuellen Abschnitt hervorzuheben.
+- In der Trip-Details-Ansicht wird die **verbleibende Restzeit** des aktuellen Abschnitts angezeigt.
+- Wenn man in der Trip-Details-Ansicht auf die verbleibende Restzeit klickt, wird in großen
+  Buchstaben (für Halb-Blinde lesbar) die **nächste Navigationsanweisung** angezeigt.
+- In Trip-Details werden **geänderte Gleise** hervor gehoben.
+- In der Liste der früheren Verbindungsanfragen wird auch die **Via-Station gespeichert**.
+- Im Kontextmenü der Stationen in der Trip-Details-Ansicht gibt es den neuen Punkt
+  "**Verbindung über hier**".
+- Die **Liste der Tarife** in der Trip-Details-Ansicht kann ein- und ausgeschaltet werden.
+- Fix: **Gehzeiten** für den **Provider VRS** werden jetzt **korrekt** behandelt.
+- Der **Produktfilter** wird **pro Netzwerk** gespeichert. Dieser wird nun **auch bei der Verbindungssuche**
+  geladen und gespeichert. **Auch bei** Abfahrtsanzeige einer **einzelnen Station** wird er berücksichtigt.
+- **Launcher Verknüpfungen** können nun pro Station nicht nur zur Verbindungssuche dorthin erstellt
+  werden, sondern auch **zum Anzeigen der Abfahrten**.
+- Im **Hauptmenü** gibt es den zusätzlichen Punkt "**Haltestellen-Favoriten**". Damit öffnen sich diese,
+  ohne dass man durch die Suche und Anzeige der nahegelegenen Haltestelle gehen muss.
+- In der Anzeige der nahegelegenen Haltestellen muss zum **Wechsel zu den Favoriten** nicht mehr das
+  Menü mit nur einem Menüpunkt geöffnet werden.
+- In der Auswahl der Favoriten gibt es jetzt die Möglichkeit, einen **neuen Favoriten anzulegen**. und
+  dafür nach einer Station zu suchen.
+- Auch **Adressen** können jetzt **als Favorit** gespeichert werden.
+- In der Anzeige der **Abfahrten einer Haltestelle** gibt es die neuen Buttons "**Lade frühere**"
+  und "**Lade spätere**", um frühere bzw. spätere Abfahrten hinzuzufügen.
+- Neue Funktion: **Ermittlung alternativer Verbindung**:
+    - In der Übersicht der gefundenen Verbindungen gibt es, sofern vom Netzwerkanbieter unterstützt,
+      einen neuen **Button "Suche Plus"**. Der Button kann verwendet werden, wenn er sichtbar und nicht
+      grau ist. Es wird dann jeweils eine Suche durchgeführt. Ist der Button danach wieder aktiv, so
+      kann eine weitere Suchstufe damit ausgelöst werden.
+    - In jeder **Suchstufe** werden weitere Verbindungen ermittelt. Neu gefundene Verbindungen werden
+      zur Unterscheidung **mit einer Farbe hinterlegt**. Die vom Netzwerk vorgeschlagenen werden **rot**
+      hinterlegt, frühere und spätere Verbindungen **grau**.
+    - In den ersten Stufen wird nach **alternativen Zubringern** zum ersten Umstieg gesucht. Dadurch
+      werden Verbindungen gesucht, bei denen man zur gleichen Zeit ankommt, aber früher losfährt.
+      Die Wartezeit wird dadurch vom Startbahnhof zum ersten Umstieg verschoben. Dadurch wird der
+      Anschluss besser erreicht. Diese Verbindungen sind **grün hinterlegt**.
+    - In weiteren Stufen werden Verbindungen mit **längeren Umsteigezeiten** (bis derzeit maximal 30
+      Minuten) gesucht. Dadurch werden neue, bisher nicht sichtbare, Verbindungsvarianten gefunden.
+      Diese Verbindungen sind **blau hinterlegt**.
+    - Weitere Verbesserungen des Algorithmus können zukünftig implementiert werden.
+- neue Anwendungsfunktion "**Navigator**" :
+    - eine **Verbindung** kann **zur Navigation** verwendet werden. Dazu gibt es in den Verbindungsdetails
+      einen neuen Button, der die Navigation für die Verbindung startet.
+    - es können **mehrere Verbindung gleichzeitig** in eigenen Navigations-"Fenstern" geöffnet werden.
+      Über den Task-Wechsler von Android kann zwischen diesen gewechselt werden.
+    - Der Navigator sieht aus **wie eine Trip-Details-Anzeige**, jedoch mit roter Aktionsleiste,
+      **ist aber interaktiv**.
+    - Es gibt dort einen **Refresh-Button**, mit dem die Fahrtabschnitte neu vom Netzwerk geladen und
+      dadurch aktualisiert werden.
+    - Im Menü an den Namen einer jedem durchfahrenen Station gibt es einen neuen Menüpunkt
+      "**Alternative Verbindung von hier**". Damit wird eine neue Trip-Suche geöffnet von dieser Station
+      mit der dort erwarteten Ankunftszeit. In der Regel wird der schon geplante Zug erneut gefunden
+      und mit einem roten Rahmen markiert. Man kann nun die neuen Verbindungsvorschläge untersuchen
+      und ggf. eine weitere Navigation auf der alternativen Route starten. Es sind dann 2
+      Navigator-Fenster geöffnet und man kann dasjenige später schließen, auf dessen Route man
+      definitiv nicht mehr fährt.
+    - Der Navigator wird auch auf dem **Sperrbildschirm** angezeigt. (Berechtigung erteilen!)
+      Dabei wird automatisch auf die Anzeige der nächsten Navigationsanweisung geschaltet.
+    - Um den Navigator zu **beenden** muss der **Clear-Button** (Kreuz-Symbol) verwendet werden.
+    - Neben dem Navigationsfenster wird eine **permanente Benachrichtigung** erzeugt.
+        - Diese wird im **Hintergrund** mit neuen Daten vom Fahrplan-Provider **erneuert**.
+        - Das Aussehen entspricht der Anzeige der nächsten Aktion im Navigationsfenster
+        - Wenn sich die erwartete Zeit oder das Abfahrtsgleis ändert, sowie 6 und 2 Minuten vor der
+          erwarteten Zeit wird ein **Signalton** abgespielt.
+    - **mehr Funktionen** in Zukunft **geplant**.
+- In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
+  **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
+  erforderlich.
+- **Korrekturen an bestehender Funktionalität**, wo Probleme aufgefallen sind.
+- [[für Entwickler: ein zusätzliches Projekt-Setup (u.a. aktuelles Gradle), wodurch die Anwendung **mit Android Studio entwickelt** werden kann.]]
 
-Diese Version kann parallel zu Öffi aus dem Playstore installiert werden. Man hat dann 2 mal 3 Start-Icons. Die von Öffi NG sind die mit dem helleren Gelbton.
+Diese Version kann parallel zu Öffi aus dem Playstore installiert werden. Man hat dann 2 mal 3
+Start-Icons. Die von Öffi NG sind die mit dem helleren Gelbton.
