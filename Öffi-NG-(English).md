@@ -2,7 +2,30 @@
 
 This is an enhanced Version of the Android App *Öffi -- King of the Time-table djungle* (
 see <https://oeffi.schildbach.de/> and <https://gitlab.com/oeffi/oeffi>) by Andreas Schildbach, with
-the following changes as compared to <https://oeffi.schildbach.de/changelog.html>:
+the changes listed below.
+
+## Disclaimer
+
+The current state of the project is "_continuous beta_". That means:
+be prepared for unexpected results and behaviour, and frequent updates.
+
+## Download, Install, Update
+
+### Installing for the first time
+
+1. Open this page on your mobile phone.
+2. Download the APK file by [clicking on this link](https://github.com/santawho/oeffi-ng/releases/latest/download/oeffi-ng.apk).
+3. Open the downloaded file in order to install it for the first time. Follow the prompts and accept the risk.
+
+### Updating
+
+1. Start the app. If a new version is available, you will be asked to download the updated APK file.
+2. Click "Ok" to proceed with the download.
+3. Open the downloaded file in order to run the update. Follow the prompts and accept the risk.
+
+## Changes compared to Öffi
+
+Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 
 - Additional provider "Deutsche Bahn (Web)" mapped as new "Deutsche Bahn" provider. It uses a
   different Web-API than the current (Jan 2025) from the original app, which is still available as "

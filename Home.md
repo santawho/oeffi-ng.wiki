@@ -29,7 +29,6 @@ unexpected results and behaviour, and frequent updates.
 2. Click "Ok" to proceed with the download.
 3. Open the downloaded file in order to run the update. Follow the prompts and accept the risk.
 
-
 ## Download, Installation, Update (Deutsch)
 
 ### Erstmalige Installation

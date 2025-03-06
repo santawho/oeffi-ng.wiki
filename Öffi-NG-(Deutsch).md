@@ -1,6 +1,29 @@
 Dies ist eine erweiterte Version der Android-App *Öffi -- Der König des Fahrplandschungels* (
 siehe <https://oeffi.schildbach.de/> und <https://gitlab.com/oeffi/oeffi>) von Andreas Schildbach,
-die folgende Änderungen gegenüber <https://oeffi.schildbach.de/changelog_de.html> enthält:
+die unten genannte Änderungen enthält.
+
+## Ausschlussklausel
+
+Der aktuelle Stand dieses Projekts ist "_fortlaufende Beta_". Das bedeutet:
+Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
+
+## Download, Installation, Update
+
+### Erstmalige Installation
+
+1. Öffne diese Seite auf deinem Handy.
+2. Lade die APK Datei herunter durch [Klicke auf diesen Link](https://github.com/santawho/oeffi-ng/releases/latest/download/oeffi-ng.apk).
+3. Öffne die heruntergeladene Datei um sie zum ersten Mal zu installieren. Folge den Anweisungen und akzeptiere das Risiko.
+
+### Update
+
+1. Starte die App Wenn eine neue Version verfügbar ist, wirst du gefragt, ob du die neue APK Datei herunterladen möchtest.
+2. Klicke "Ok" um mit dem Download fortzufahren.
+3. Öffne die heruntergeladene Datei um sie zum ersten Mal zu installieren. Folge den Anweisungen und akzeptiere das Risiko.
+
+## Änderungen gegenüber Öffi
+
+Änderungen in dieser App gegenüber <https://oeffi.schildbach.de/changelog_de.html>
 
 - **Zusätzlicher Provider "Deutsche Bahn Web)"** verwendet einen weiteren API-Endpunkt. Dieser
   scheint aktuell ein paar vorteilhafte Unterschiede zu Movas zu haben.
