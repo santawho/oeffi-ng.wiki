@@ -63,9 +63,14 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
   Bisher nur bei "Deutsche Bahn (Web und Movas)".
 - Sowohl in der Trip-Details-Ansicht, als auch in der Abfahrtsliste, kann man auf die **Liniennummer
   klicken**. Damit wird der **gesamte Zuglauf angezeigt** (a.k.a. Journey-Anzeige), sofern der Provider
-  dies unterstützt. Bisher bei "Deutsche Bahn (Web und Movas)" und HAFAS-basierten Providern. Die
-  Implementierung für EFA-basierte Provider sollte noch ausführlich getestet werden, weil die
+  dies unterstützt. Dies basiert auf einer Erweiterung der Public-Transport-Enabler-Library.
+  Bisher implementiert bei "Deutsche Bahn (Web und Movas)" und Non-Legacy-HAFAS-basierten Providern.
+  Die Implementierung für EFA-basierte Provider sollte noch ausführlich getestet werden, weil die
   API-Varianten im Feld sehr unterschiedlich sind.
+- In der Public-Transport-Enabler-Library gibt es eine neue Funktion zum **erneuten Laden eines zuvor
+  gefundenen Trips**, wodurch die aktuellen Echtzeitdaten geladen werden. Diese Funktion wird in Öffi
+  verwendet beim **Öffnen eines Trips aus der Such-Historie**, wodurch dieser mit aktuellen Daten gezeigt wird.
+  Dies ist momentan implementiert bei "Deutsche Bahn (Web und Movas)" und Non-Legacy-HAFAS-basierten Providern.
 - In der **Trip-Übersicht** ist nun der **Reload-Button** voll wirksam.
 - In der **Trip-Übersicht** werden nun zusätzlich **relative (verbleibende) Zeiten**
   und die **Gleise** für den Fahrtantritt angezeigt.

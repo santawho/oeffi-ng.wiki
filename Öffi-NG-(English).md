@@ -41,8 +41,14 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Station menu with additional function to open an informational page about the station, if provided
   by the network.
 - By clicking on a line number in trip details or station departure views, the complete run of the
-  train (tram, bus, etc.) is shown, including all stops. This is currently implemented for these
-  providers: HAFAS-based, DB providers, EFA-based providers (requires more testing).
+  train (tram, bus, etc.) is shown including all stops, if the provider supports this.
+  This function is based on an extension of the Public-Transport-Enabler library.
+  This is currently implemented for these providers: Non-Legacy-HAFAS-based, DB providers,
+  and EFA-based providers (requires more testing).
+- The Public-Transport-Enabler library has a new function to load a previously found trip again
+  with updated real-time data. This is used by Öffi when opening a stored trip from the query history,
+  thereby refreshing its data. This is currently implemented for these providers:
+  Non-Legacy-HAFAS-based, DB providers.
 - The reload button in the trip overview display is now functional.
 - The trip overview additionally shows relative (remaining) times und platform information for the
   initial legs.
