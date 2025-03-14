@@ -144,6 +144,8 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
         - Wenn sich die erwartete Zeit oder das Abfahrtsgleis ändert, sowie 6 und 2 Minuten vor der
           erwarteten Zeit wird ein **Signalton** abgespielt.
     - **mehr Funktionen** in Zukunft **geplant**.
+- In der Trip-Details-Ansicht gibt es eine weitere Funktion zum **Teilen der Reise inklusive einem Link**,
+  mit dem der Empfänger diese Reise in Öffi-NG laden und öffnen kann.
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.

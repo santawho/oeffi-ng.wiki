@@ -122,6 +122,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
           track, as well as 6 und 2 minutes prior to the next event. The sound can be changed in the
           Android settings.
     - more functions to come in the future.
+- The trip details view has a new function to share the itinerary including a link,
+  that can be used by the recipient to load an open the journey in Öffi-NG.
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
 - Many fixes for known problems in existing functions.
