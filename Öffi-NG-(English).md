@@ -65,6 +65,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The sections of a trip in the details view are rendered with different background colors.
 - The track information in trip details is highlighted when changed.
 - The via station is saved in the query history.
+- Entries from the query history can be removed or marked as favorite by swiping left or right.
 - The context menu of the stations in the trip details view has a new item "connection via here".
 - The list of fares in the trip details view can be toggled on and off.
 - VRS provider: fix incorrect walking times.

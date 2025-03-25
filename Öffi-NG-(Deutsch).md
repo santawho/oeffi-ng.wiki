@@ -86,6 +86,8 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
   Buchstaben (für Halb-Blinde lesbar) die **nächste Navigationsanweisung** angezeigt.
 - In Trip-Details werden **geänderte Gleise** hervor gehoben.
 - In der Liste der früheren Verbindungsanfragen wird auch die **Via-Station gespeichert**.
+- Einträge in der Liste der früheren Verbindungsanfragen können gelöscht oder als Favorit markiert werden,
+  idem sie nach links oder rechts gewischt werden.
 - Im Kontextmenü der Stationen in der Trip-Details-Ansicht gibt es den neuen Punkt
   "**Verbindung über hier**".
 - Die **Liste der Tarife** in der Trip-Details-Ansicht kann ein- und ausgeschaltet werden.
