@@ -148,6 +148,17 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
     - **mehr Funktionen** in Zukunft **geplant**.
 - In der Trip-Details-Ansicht gibt es eine weitere Funktion zum **Teilen der Reise inklusive einem Link**,
   mit dem der Empfänger diese Reise in Öffi-NG laden und öffnen kann.
+- Das Handling der App-Icons wurde neu gestaltet:
+    - Nur noch das Icon für die Verbindungssuche wird im Launcher angezeigt.
+      Das Vorhandensein von 3 Icons hatte Nutzer verwirrt, weil dieses Android-Konzept allgemein
+      unbekannt ist.
+    - Das Icon zum Start der Verbindungssuche ist nun das App-Icon. An diesem App-Icon gibt es
+      Verknüfungen, die durch langes Halten sichtbar werden, und mit denen die beiden anderen
+      Hauptfunktionen gestartet werden können.
+    - Die bisherigen Icons können aus der App heraus erzeugt werden. Diese Funktion findet man
+      in den Einstellungen.
+    - Es werden statt der alten Icons nun Adaptive Icons verwendet. Außerdem gibt es Monochrome Icons,
+      die vom Pixel-Launcher als Themed Icons verwendet werden können.
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.
