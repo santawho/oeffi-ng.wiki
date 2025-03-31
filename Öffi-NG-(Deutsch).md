@@ -105,6 +105,8 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
 - Auch **Adressen** können jetzt **als Favorit** gespeichert werden.
 - In der Anzeige der **Abfahrten einer Haltestelle** gibt es die neuen Buttons "**Lade frühere**"
   und "**Lade spätere**", um frühere bzw. spätere Abfahrten hinzuzufügen.
+- In der Anzeige der **Abfahrten einer Haltestelle** werden entfallende Halte nun angezeigt, und zwar
+  durchgestrichen. Diese Halte können durch einen Button ausgeblendet werden.
 - Neue Funktion: **Ermittlung alternativer Verbindung**:
     - In der Übersicht der gefundenen Verbindungen gibt es, sofern vom Netzwerkanbieter unterstützt,
       einen neuen **Button "Suche Plus"**. Der Button kann verwendet werden, wenn er sichtbar und nicht

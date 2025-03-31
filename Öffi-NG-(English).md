@@ -80,8 +80,10 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Within the favorite station selection dialog it is now possible to add a new favorite by searching
   for it by name.
 - It is now also possible to add an address as favorite.
-- Station departure view now comes with "load later" and "load earlier" buttons to show more
+- The station departure view now comes with "load later" and "load earlier" buttons to show more
   departures in the future or past.
+- The station departure view now shows cancelled departures as striked through. These departures
+  can be hidden from the view via a toggle button.
 - New function: Determination of alternative connections:
     - In the overview of the found connections, there is a new "Search Plus" button, if supported by
       the network provider. The button can be used if it is visible and not gray. Each click carries
