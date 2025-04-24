@@ -127,7 +127,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - more functions to come in the future.
 - The trip details view has a new function to share the itinerary including a link,
   that can be used by the recipient to load an open the journey in Öffi-NG.
-- The handling of the app ions has been modernized:
+- The handling of the app icons has been modernized:
     - Just the icon of the trip search function is shown in the launcher.
       The existence of 3 icons had confused many users, because this concept of Android is not well known.
     - The icon of the trip search function is now the app icon. This app icon has shortcuts,
@@ -135,6 +135,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - The previous icons can be created from within the app. This function can be found in the preferences menu.
     - The app now uses adaptive icons instead of the legacy ones. Additionally, there are monochrome icons,
       which are used by the Pixel launcher to show themed icons.
+- Using a location from map applications like Locus (using the share function) is now working (again).
+  Furthermore sharing a location from Google Maps is now possible, too.
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
 - Many fixes for known problems in existing functions.

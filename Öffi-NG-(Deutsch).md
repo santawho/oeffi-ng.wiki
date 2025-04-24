@@ -161,6 +161,8 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
       in den Einstellungen.
     - Es werden statt der alten Icons nun Adaptive Icons verwendet. Außerdem gibt es Monochrome Icons,
       die vom Pixel-Launcher als Themed Icons verwendet werden können.
+- Das Übernehmen einer Position aus Karten-Apps wie Locus (durch Teilen-Funktion) ist nun (wieder) möglich.
+  Weiterhin kann auch aus Google Maps heraus eine Position von der Karte in Öffi durch die Teilen-Funktion genutzt werden.
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.
