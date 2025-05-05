@@ -150,7 +150,7 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
     - **mehr Funktionen** in Zukunft **geplant**.
 - In der Trip-Details-Ansicht gibt es eine weitere Funktion zum **Teilen der Reise inklusive einem Link**,
   mit dem der Empfänger diese Reise in Öffi-NG laden und öffnen kann.
-- Das Handling der App-Icons wurde neu gestaltet:
+- Das **Handling der App-Icons** wurde neu gestaltet:
     - Nur noch das Icon für die Verbindungssuche wird im Launcher angezeigt.
       Das Vorhandensein von 3 Icons hatte Nutzer verwirrt, weil dieses Android-Konzept allgemein
       unbekannt ist.
@@ -161,11 +161,12 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
       in den Einstellungen.
     - Es werden statt der alten Icons nun Adaptive Icons verwendet. Außerdem gibt es Monochrome Icons,
       die vom Pixel-Launcher als Themed Icons verwendet werden können.
-- Das Übernehmen einer Position aus Karten-Apps wie Locus (durch Teilen-Funktion) ist nun (wieder) möglich.
+- Das **Übernehmen einer Position aus Karten-Apps** wie Locus (durch Teilen-Funktion) ist nun (wieder) möglich.
   Weiterhin kann auch aus Google Maps heraus eine Position von der Karte in Öffi durch die Teilen-Funktion genutzt werden.
-- Durch Klick auf das "H"-Symbol der Abfahrt- oder Ankunft-Haltestelle wird deren Koordinate
-  als Adresse bei der Verbindungssuche verwendet. Dadurch wird nicht die Abfahrt an der Haltestelle
-  erzwungen, sondern ggf. auch ein Fußweg zu einer anderen Haltestelle berücksichtigt.
+- Durch Klick auf das "H"-Symbol der Abfahrt- oder Ankunft-Haltestelle wird deren
+  **Koordinate als Adresse bei der Verbindungssuche** verwendet.
+  Dadurch wird nicht die Abfahrt an der Haltestelle erzwungen, sondern ggf. auch ein Fußweg
+  zu einer anderen Haltestelle berücksichtigt.
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.
