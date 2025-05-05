@@ -163,6 +163,9 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
       die vom Pixel-Launcher als Themed Icons verwendet werden können.
 - Das Übernehmen einer Position aus Karten-Apps wie Locus (durch Teilen-Funktion) ist nun (wieder) möglich.
   Weiterhin kann auch aus Google Maps heraus eine Position von der Karte in Öffi durch die Teilen-Funktion genutzt werden.
+- Durch Klick auf das "H"-Symbol der Abfahrt- oder Ankunft-Haltestelle wird deren Koordinate
+  als Adresse bei der Verbindungssuche verwendet. Dadurch wird nicht die Abfahrt an der Haltestelle
+  erzwungen, sondern ggf. auch ein Fußweg zu einer anderen Haltestelle berücksichtigt.
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.

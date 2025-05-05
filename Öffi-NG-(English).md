@@ -137,6 +137,9 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       which are used by the Pixel launcher to show themed icons.
 - Using a location from map applications like Locus (using the share function) is now working (again).
   Furthermore sharing a location from Google Maps is now possible, too.
+- By clicking on the "H"-Symbol of the departure or arrival station, you can use the address of
+  the station for the connection search. This way, the search is not bound to that station but
+  may also include a foot walk to another station.
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
 - Many fixes for known problems in existing functions.
