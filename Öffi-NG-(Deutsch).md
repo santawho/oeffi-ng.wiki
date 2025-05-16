@@ -107,6 +107,9 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
   und "**Lade spätere**", um frühere bzw. spätere Abfahrten hinzuzufügen.
 - In der Anzeige der **Abfahrten einer Haltestelle** werden entfallende Halte nun angezeigt, und zwar
   durchgestrichen. Diese Halte können durch einen Button ausgeblendet werden.
+- Beim Öffnen der Anzeige der **Abfahrten einer Haltestelle** aus der Trip-Details-Ansicht werden
+  nun die Abfahrten angezeigt, **die nach der Zeit der Ankunft stattfinden**
+  statt denen zur Zeit der Abfrage ("jetzt").
 - Neue Funktion: **Ermittlung alternativer Verbindung**:
     - In der Übersicht der gefundenen Verbindungen gibt es, sofern vom Netzwerkanbieter unterstützt,
       einen neuen **Button "Suche Plus"**. Der Button kann verwendet werden, wenn er sichtbar und nicht
