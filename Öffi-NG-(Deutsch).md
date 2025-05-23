@@ -85,6 +85,7 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
 - Wenn man in der Trip-Details-Ansicht auf die verbleibende Restzeit klickt, wird in großen
   Buchstaben (für Halb-Blinde lesbar) die **nächste Navigationsanweisung** angezeigt.
 - In Trip-Details werden **geänderte Gleise** hervor gehoben.
+- In Trip-Details werden die **Ortsnamen angezeigt**, wenn ein Bus über verschiedene Orte fährt.
 - In der Liste der früheren Verbindungsanfragen wird auch die **Via-Station gespeichert**.
 - Einträge in der Liste der früheren Verbindungsanfragen können gelöscht oder als Favorit markiert werden,
   idem sie nach links oder rechts gewischt werden.
