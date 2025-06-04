@@ -58,6 +58,8 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
   Einstellung der App geladen, d.h. Deutsch bei deutschen Geräten und sonst Englisch als Default wie
   bisher. Bei den neuen "**Deutsche Bahn**" Providern werden sogar **mehr Sprachen** unterstützt.
 - **Links zu den Zusatzinfos sind klickbar** und öffnen die Seite im Browser
+- **URLs innerhalb der Zusatzinfos sind klickbar** und öffnen die Seite im Browser
+- **Telefonnummern (AST, Rufbus) innerhalb der Zusatzinfos sind klickbar** und öffnen die Telefon-App
 - In den Popup-Menüs zu **Stationen** gibt es den Punkt "**Infoseite öffnen**", falls der Provider einen
   Link bereitstellt. Damit wird im Web-Browser weitere Information über den Bahnhof angezeigt.
   Bisher nur bei "Deutsche Bahn (Web und Movas)".

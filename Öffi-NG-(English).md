@@ -37,7 +37,9 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - All additional information will be shown now.
 - Additional information will be shown in the language of the user-interface, if available,
   otherwise will fall back to English.
-- Hyper-links in additional information are cklickable.
+- Hyper-links in additional information are clickable and open the web browser.
+- URLs in additional information are clickable and open the web browser.
+- Phone numbers in additional information are clickable and open the phone app.
 - Station menu with additional function to open an informational page about the station, if provided
   by the network.
 - By clicking on a line number in trip details or station departure views, the complete run of the
