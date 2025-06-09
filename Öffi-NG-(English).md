@@ -115,6 +115,9 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       interactive.
     - The navigator view has a refresh button, which loads new data for each of the sections of the
       trip.
+    - Furthermore, the trip data is refreshed automatically. The update frequency depends on the
+      timely proximity of the next action, thus capturing short term changes, e.g. tracks, when
+      approaching a change-over.
     - There is a new menu entry "Alternative Connections from here" in the menu at the names of each
       station passed along the route. This opens a new trip search from this station with the
       estimated arrival time at the station. Usually the train already planned will be found and

@@ -42,8 +42,8 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
   eine neue Suchfunktion der DB verwendet. Bei der ersten Installation der Anwendung wird nun nicht
   mehr gefragt, welcher Provider verwendet werden soll, sondern es wird dieser automatisch
   verwendet.
-- die bisherigen **Provider "Deutsche Bahn (xxx)"** sind wie gehabt verfügbar und haben den **Fokus
-  ** weiterhin auf **Fernverkehr**.
+- die bisherigen **Provider "Deutsche Bahn (xxx)"** sind wie gehabt verfügbar
+  und haben den **Fokus** weiterhin auf **Fernverkehr**.
 - Ein paar **Korrekturen** am Provider "Deutsche Bahn (Movas)".
 - bei "DB Regional (HAFAS)" (wenn der grundsätzlich noch funktionieren würde) werden Regionalbahnen
   mit Liniennummer und nicht wie bisher (oder jetzt weiterhin bei "DB Fern") mit Fahrtnummern
@@ -90,7 +90,7 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
 - In Trip-Details werden die **Ortsnamen angezeigt**, wenn ein Bus über verschiedene Orte fährt.
 - In der Liste der früheren Verbindungsanfragen wird auch die **Via-Station gespeichert**.
 - Einträge in der Liste der früheren Verbindungsanfragen können gelöscht oder als Favorit markiert werden,
-  idem sie nach links oder rechts gewischt werden.
+  indem sie nach links oder rechts gewischt werden.
 - Im Kontextmenü der Stationen in der Trip-Details-Ansicht gibt es den neuen Punkt
   "**Verbindung über hier**".
 - Die **Liste der Tarife** in der Trip-Details-Ansicht kann ein- und ausgeschaltet werden.
@@ -139,6 +139,8 @@ Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
       **ist aber interaktiv**.
     - Es gibt dort einen **Refresh-Button**, mit dem die Fahrtabschnitte neu vom Netzwerk geladen und
       dadurch aktualisiert werden.
+    - Außerdem erfolgt der **Refresh automatisch**, wobei die Frequenz von der Nähe zur nächsten Aktion
+      abhängt. So werden insbesondere kurzfristige Gleiswechsel kurz vor dem Umsteigen erkannt.
     - Im Menü an den Namen einer jedem durchfahrenen Station gibt es einen neuen Menüpunkt
       "**Alternative Verbindung von hier**". Damit wird eine neue Trip-Suche geöffnet von dieser Station
       mit der dort erwarteten Ankunftszeit. In der Regel wird der schon geplante Zug erneut gefunden
