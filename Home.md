@@ -15,6 +15,17 @@ See details in [English](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-
 The current state of the project is "_continuous beta_". That means: be prepared for
 unexpected results and behaviour, and frequent updates.
 
+I did the modifications compared to the **original _Öffi_ app** for my own personal use.
+They are based on my own personal requirements when using public transport services.
+Other users may have other requirements I may not be aware of.
+Furthermore, my time to make this app is still limited mostly to periods of bad weather.
+Times of good weather are usually reserved to "field testing" the app. 
+That said, all additional features and user interface design are highly opinionated.
+You are free to stay with the **original _Öffi_ app**, if this version does not fit your needs.
+
+Until further decision, this app version **will not be published in any store**
+like the _Google Play Store_ or _F-Droid_.
+
 ## Download, Install, Update (English)
 
 ### Installing for the first time

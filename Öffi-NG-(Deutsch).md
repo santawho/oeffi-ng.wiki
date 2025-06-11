@@ -7,6 +7,17 @@ die unten genannte Änderungen enthält.
 Der aktuelle Stand dieses Projekts ist "_fortlaufende Beta_". Das bedeutet:
 Sei vorbereitet auf unerwartete Ergebnisse und Verhalten und häufige Updates.
 
+Ich habe die Änderung im Vergleich zur **Original-_Öffi_-App** für meinen eigenen persönlichen Gebrauch gemacht.
+Sie basieren auf meinen eigenen persönlichen Anforderungen bei der Nutzung öffentlicher Verkehrsmittel.
+Andere Nutzer können andere Anforderungen haben, die mir nicht bewusst sind.
+Weiterhin ist meine Zeit, diese App zu erstellen begrenzt, hauptsächlich auf Schlechtwetterzeiten.
+Zeiten guten Wetters sind dem "Feldtest" der App vorbehalten.
+Infolgedessen sind alle Features und das User-Interface-Design als voreingenommen zu betrachten.
+Es bleibt dir frei, weiterhin die **Original-_Öffi_-App** zu verwenden, wenn diese Version nicht zu deinen Bedürfnissen passt.
+
+Bis zu weiteren Entscheidungen wird diese App-Version **nicht in irgendwelchen Stores veröffentlicht**,
+wie zum Beispiel dem _Google Play Store_ oder _F-Droid_.
+
 ## Download, Installation, Update
 
 ### Erstmalige Installation
