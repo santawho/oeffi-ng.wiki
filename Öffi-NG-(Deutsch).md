@@ -30,7 +30,7 @@ wie zum Beispiel dem _Google Play Store_ oder _F-Droid_.
 
 1. Starte die App Wenn eine neue Version verfügbar ist, wirst du gefragt, ob du die neue APK Datei herunterladen möchtest.
 2. Klicke "Ok" um mit dem Download fortzufahren.
-3. Öffne die heruntergeladene Datei um sie zum ersten Mal zu installieren. Folge den Anweisungen und akzeptiere das Risiko.
+3. Öffne die heruntergeladene Datei um das Update durchzuführen. Folge den Anweisungen und akzeptiere das Risiko.
 
 ## Änderungen gegenüber Öffi
 
