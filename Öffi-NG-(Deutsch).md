@@ -124,7 +124,13 @@ wie zum Beispiel dem _Google Play Store_ oder _F-Droid_.
 - Beim Öffnen der Anzeige der **Abfahrten einer Haltestelle** aus der Trip-Details-Ansicht werden
   nun die Abfahrten angezeigt, **die nach der Zeit der Ankunft stattfinden**
   statt denen zur Zeit der Abfrage ("jetzt").
+- In der Anzeige der Abfahrten, werden die Ortsnamen bei Zielen angezeigt, die außerhalb des Abfahrtsortes liegen. 
 - In der Trip-Details-Ansicht gibt es zusätzlich den Menüpunkt zum Anzeigen **nahegelegener Abfahrten**.
+- Neue Funktion: **Schnelle Ortswahl**:
+    - Bei der Verbindungssuche gibt es eine neue Funktion, um **Start und Ziel** und ggf. Via **noch schneller** zu wählen.
+    - Die Funktion kann in den **User Interface Einstellungen** aktiviert werden.
+    - Das Eingabeelement zeigt die **zuletzt verwendeten Orte**.
+    - **Durch Ziehen von Start nach Ziel** werden die Orte gewählt und die Suche gestartet.
 - Neue Funktion: **Ermittlung alternativer Verbindung**:
     - In der Übersicht der gefundenen Verbindungen gibt es, sofern vom Netzwerkanbieter unterstützt,
       einen neuen **Button "Suche Plus"**. Der Button kann verwendet werden, wenn er sichtbar und nicht
