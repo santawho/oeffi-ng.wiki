@@ -121,6 +121,8 @@ wie zum Beispiel dem _Google Play Store_ oder _F-Droid_.
   und "**Lade spätere**", um frühere bzw. spätere Abfahrten hinzuzufügen.
 - In der Anzeige der **Abfahrten einer Haltestelle** werden entfallende Halte nun angezeigt, und zwar
   durchgestrichen. Diese Halte können durch einen Button ausgeblendet werden.
+- In der Anzeige der **Abfahrten einer Haltestelle** können nun die äquivalenten Haltestellen ausgewählt werden.
+  So können z.B. auch die Abfahrten von Bussen an einem Bahnhalt sichtbar gemacht werden.
 - Beim Öffnen der Anzeige der **Abfahrten einer Haltestelle** aus der Trip-Details-Ansicht werden
   nun die Abfahrten angezeigt, **die nach der Zeit der Ankunft stattfinden**
   statt denen zur Zeit der Abfrage ("jetzt").

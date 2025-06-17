@@ -98,11 +98,12 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   departures in the future or past.
 - The station departure view now shows cancelled departures as striked through. These departures
   can be hidden from the view via a toggle button.
+- The station departure view now makes the equivalent stations selectable.
 - When opening the station departure view from the trip details view, it now shows departures after
   the arrival time, instead of the time of the request ("now").
 - The station departure view now shows place names of destinations which are outside the stations place.
 - The trip details view additionally provides a menu item to show nearby departures.
-- New function: **Quick Location Selector**:
+- New function: Quick Location Selector:
     - When searching for connections there is a new function to select origin and destination (and maybe via) even quicker.
     - The function can be enabled in the user interface preferences.
     - The input element shows the most recently used stations. 
