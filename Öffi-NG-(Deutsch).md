@@ -149,7 +149,7 @@ wie zum Beispiel dem _Google Play Store_ oder _F-Droid_.
       Minuten) gesucht. Dadurch werden neue, bisher nicht sichtbare, Verbindungsvarianten gefunden.
       Diese Verbindungen sind **blau hinterlegt**.
     - Weitere Verbesserungen des Algorithmus können zukünftig implementiert werden.
-- neue Anwendungsfunktion "**Navigator**" :
+- Neue Anwendungsfunktion "**Navigator**" :
     - eine **Verbindung** kann **zur Navigation** verwendet werden. Dazu gibt es in den Verbindungsdetails
       einen neuen Button, der die Navigation für die Verbindung startet.
     - es können **mehrere Verbindung gleichzeitig** in eigenen Navigations-"Fenstern" geöffnet werden.
@@ -195,7 +195,16 @@ wie zum Beispiel dem _Google Play Store_ oder _F-Droid_.
   **Koordinate als Adresse bei der Verbindungssuche** verwendet.
   Dadurch wird nicht die Abfahrt an der Haltestelle erzwungen, sondern ggf. auch ein Fußweg
   zu einer anderen Haltestelle berücksichtigt.
-- **Splash-Screen** explizit hinzugefügt. Dadurch wird er z.B. auch auf MIUI-Geräten unter Android 12 angezeigt. 
+- **Splash-Screen** explizit hinzugefügt. Dadurch wird er z.B. auch auf MIUI-Geräten unter Android 12 angezeigt.
+- Neue Funktion: **Sprachbefehle**
+    - Verfügbar, wenn in den Einstellungen aktiviert, und die Spracherkennung muss auf dem Gerät installiert sein
+    - Wird das Hauptmenü geöffnet, dann horcht das Gerät auf eine Spracheingabe.
+    - Wird ein bekanntes Befehlsformat erkannt, so wird der Befehl ausgeführt. Verfügbare Befehle sind wie folgt.
+    - Verbindungsanfrage:
+        - "von Hamburg nach Berlin Spandau"
+        - "von Hamburg über Hannover nach Berlin Spandau" oder "von Hamburg nach Berlin Spandau über Hannover"
+    - Abfahrten:
+        - "Abfahrten in Köln Hauptbahnhof"
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.

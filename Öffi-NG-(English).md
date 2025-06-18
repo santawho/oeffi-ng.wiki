@@ -168,6 +168,15 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   the station for the connection search. This way, the search is not bound to that station but
   may also include a foot walk to another station.
 - The splash screen was added explicitly, thereby showing it also e.g. on MIUI devices on Android 12. 
+- New application function: Voice Commands
+    - Available, wenn activated in settings, and speech recognition must be installed on the device.
+    - When opening the main menu, the device listens for speech input.
+    - When one of the defined command formats is detected, the command will be executed. Provided commands are as follows.
+    - Directions:
+        - "from Hamburg to Berlin Spandau"
+        - "from Hamburg via Hannover to Berlin Spandau" or "von Hamburg to Berlin Spandau via Hannover"
+    - Departures:
+        - "Departures at Köln Hauptbahnhof"
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
 - Many fixes for known problems in existing functions.
