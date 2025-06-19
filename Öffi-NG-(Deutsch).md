@@ -201,10 +201,12 @@ wie zum Beispiel dem _Google Play Store_ oder _F-Droid_.
     - Wird das Hauptmenü geöffnet, dann horcht das Gerät auf eine Spracheingabe.
     - Wird ein bekanntes Befehlsformat erkannt, so wird der Befehl ausgeführt. Verfügbare Befehle sind wie folgt.
     - Verbindungsanfrage:
-        - "von Hamburg nach Berlin Spandau"
-        - "von Hamburg über Hannover nach Berlin Spandau" oder "von Hamburg nach Berlin Spandau über Hannover"
+      - "(ZEIT) von Hamburg nach Berlin Spandau"
+      - "(ZEIT) von Hamburg über Hannover nach Berlin Spandau" oder "(ZEIT) von Hamburg nach Berlin Spandau über Hannover"
     - Abfahrten:
-        - "Abfahrten in Köln Hauptbahnhof"
+      - "(ZEIT) Abfahrten in Köln Hauptbahnhof"
+    - "(ZEIT)" ist eine optionale Zeitangabe:
+      - Beispiele: "um 12 Uhr", "um 12 Uhr 13", "in einer Stunde", "in 2 Stunden", "in 1 Minute", "in 30 Minuten" 
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.

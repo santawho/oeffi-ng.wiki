@@ -173,14 +173,17 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - When opening the main menu, the device listens for speech input.
     - When one of the defined command formats is detected, the command will be executed. Provided commands are as follows.
     - Directions:
-        - "from Hamburg to Berlin Spandau"
-        - "from Hamburg via Hannover to Berlin Spandau" or "von Hamburg to Berlin Spandau via Hannover"
+      - "(TIME) from Hamburg to Berlin Spandau"
+      - "(TIME) from Hamburg via Hannover to Berlin Spandau" or "(TIME) von Hamburg to Berlin Spandau via Hannover"
     - Departures:
-        - "Departures at Köln Hauptbahnhof"
+      - "(TIME) Departures at Köln Hauptbahnhof"
+    - "(TIME)" is an optional time specification:
+      - examples: "at 12 o'clock", "at twelve thirteen", "in one minute", "in ten minutes", "in one hour", "in two hours"
+    - _Note: English speech recognition needs further testing by willing beta-testers_
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
 - Many fixes for known problems in existing functions.
-- [for developers: additional project setup (updated Gradle etc,) for developing the app using Android Studio]
+- [for developers: additional project setup (updated Gradle etc.) for developing the app using Android Studio]
 
 This version can be installed side-by-side with the original app. You will then have 2 times 3
 startup icons. Those from Öffi NG are the ones with the lighter yellow color.
