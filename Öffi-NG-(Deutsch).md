@@ -129,6 +129,9 @@ wie zum Beispiel dem _Google Play Store_ oder _F-Droid_.
   statt denen zur Zeit der Abfrage ("jetzt").
 - In der Anzeige der Abfahrten, werden die Ortsnamen bei Zielen angezeigt, die außerhalb des Abfahrtsortes liegen. 
 - In der Trip-Details-Ansicht gibt es zusätzlich den Menüpunkt zum Anzeigen **nahegelegener Abfahrten**.
+- Bei der **Suche nach Haltestellen** bzw. Orten wird nun eine **Filteroption** angeboten, so dass man die
+  gefundenen Treffer nach Haltestellen, Adressen oder POIs filtern kann. Allerdings muss dies vom Anbieter
+  unterstützt werden (z.B. ist bei DB-Web bisher nicht vollständig bekannt, wie der Parameter übergeben werden kann)
 - Neue Funktion: **Schnelle Ortswahl**:
     - Bei der Verbindungssuche gibt es eine neue Funktion, um **Start und Ziel** und ggf. Via **noch schneller** zu wählen.
     - Die Funktion kann in den **User Interface Einstellungen** aktiviert werden.

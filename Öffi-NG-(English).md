@@ -104,6 +104,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   the arrival time, instead of the time of the request ("now").
 - The station departure view now shows place names of destinations which are outside the stations place.
 - The trip details view additionally provides a menu item to show nearby departures.
+- When searching for stations or locations, Öffi now offers options to filerthe results for stations,
+  addresses or POIs. Caveat: this must be supported by the network provider.
 - New function: Quick Location Selector:
     - When searching for connections there is a new function to select origin and destination (and maybe via) even quicker.
     - The function can be enabled in the user interface preferences.
