@@ -36,9 +36,11 @@ like the _Google Play Store_ or _F-Droid_.
 
 ### Updating
 
-1. Start the app. If a new version is available, you will be asked to download the updated APK file.
-2. Click "Ok" to proceed with the download.
-3. Open the downloaded file in order to run the update. Follow the prompts and accept the risk.
+1. Start the app. If a new version is available, you will be asked to download and install the updated APK file.
+2. The app can update itself, but requires permission to do so.
+   If you accept this, click "download and install" to proceed. Follow the prompts and accept the risk.
+3. If you don't trust the app, click "download for manual installation" to proceed with the download by your web browser.
+   Then open the downloaded file in order to run the update. Follow the prompts and accept the risk.
 
 ## Download, Installation, Update (Deutsch)
 
@@ -50,6 +52,8 @@ like the _Google Play Store_ or _F-Droid_.
 
 ### Update
 
-1. Starte die App Wenn eine neue Version verfügbar ist, wirst du gefragt, ob du die neue APK Datei herunterladen möchtest.
-2. Klicke "Ok" um mit dem Download fortzufahren.
-3. Öffne die heruntergeladene Datei um das Update durchzuführen. Folge den Anweisungen und akzeptiere das Risiko.
+1. Starte die App Wenn eine neue Version verfügbar ist, wirst du gefragt, ob du die neue APK Datei herunterladen und installieren möchtest.
+2. Die App kann sich selbst updaten, benötigt dafür aber entsprechende Rechte.
+   Wenn du das akzeptierst, klicke auf "herunterladen und installieren" um fortzufahren. Folge den Anweisungen und akzeptiere das Risiko.
+3. Wenn du der App nicht vertraust, klicke auf "Herunterladen zur händischen Installation" um mit dem Download in deinem Web-Browser fortzufahren.
+   Öffne die heruntergeladene Datei um das Update durchzuführen. Folge den Anweisungen und akzeptiere das Risiko.
