@@ -201,6 +201,8 @@ wie zum Beispiel dem _Google Play Store_ oder _F-Droid_.
   **Koordinate als Adresse bei der Verbindungssuche** verwendet.
   Dadurch wird nicht die Abfahrt an der Haltestelle erzwungen, sondern ggf. auch ein Fußweg
   zu einer anderen Haltestelle berücksichtigt.
+- Beim Wechsel des Verkehrsnetzes werden die bereits gesuchten Orte (als Adresse) übernommen,
+  um mit dem anderen Provider die gleiche Verbindung suchen zu können.  
 - **Splash-Screen** explizit hinzugefügt. Dadurch wird er z.B. auch auf MIUI-Geräten unter Android 12 angezeigt.
 - Neue Funktion: **Sprachbefehle**
     - Verfügbar, wenn in den Einstellungen aktiviert, und die Spracherkennung muss auf dem Gerät installiert sein

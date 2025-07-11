@@ -172,6 +172,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - By clicking on the "H"-Symbol of the departure or arrival station, you can use the address of
   the station for the connection search. This way, the search is not bound to that station but
   may also include a foot walk to another station.
+- When switching the network provider, the locations are taken over (as address) to enable searching
+  for the same connection using the other provider.
 - The splash screen was added explicitly, thereby showing it also e.g. on MIUI devices on Android 12. 
 - New application function: Voice Commands
     - Available, wenn activated in settings, and speech recognition must be installed on the device.
