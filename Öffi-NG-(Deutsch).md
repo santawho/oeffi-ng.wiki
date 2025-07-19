@@ -206,6 +206,10 @@ führen lassen.
       die vom Pixel-Launcher als Themed Icons verwendet werden können.
 - Das **Übernehmen einer Position aus Karten-Apps** wie Locus (durch Teilen-Funktion) ist nun (wieder) möglich.
   Weiterhin kann auch aus Google Maps heraus eine Position von der Karte in Öffi durch die Teilen-Funktion genutzt werden.
+- Anzeige der **Landkarten** ist nun auch **im Portrait-Modus** möglich.
+  Dazu gibt es im Action-Bar einen zusätzlichen Button, um die Kartenanzeige ein- und auszuschalten.
+- Die **Pixel-Auflösung der Kartendarstellung** kann in den Einstellungen angepasst werden,
+  um mehr oder weniger Details zu sehen, bei gleichzeitiger Veränderung der Schriftgröße in der Karte.
 - Durch Klick auf das "H"-Symbol der Abfahrt- oder Ankunft-Haltestelle wird deren
   **Koordinate als Adresse bei der Verbindungssuche** verwendet.
   Dadurch wird nicht die Abfahrt an der Haltestelle erzwungen, sondern ggf. auch ein Fußweg
