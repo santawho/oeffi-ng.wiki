@@ -187,6 +187,13 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   may also include a foot walk to another station.
 - When switching the network provider, the locations are taken over (as address) to enable searching
   for the same connection using the other provider.
+- New application function: **Alternate location search**
+    - you can now use an alternate provider for searching for locations
+    - the location inputs on the connection search screen provide a menu item,
+      which switches the search to the alternate provider for the next search operation.
+    - However, it is not possible to search for stations, just addresses.
+    - There is a new class hierarchy in Public Transport Enabler (PTE)
+    - As a first provider, Nominatim has been implemented
 - The splash screen was added explicitly, thereby showing it also e.g. on MIUI devices on Android 12. 
 - New application function: Voice Commands
     - Available, wenn activated in settings, and speech recognition must be installed on the device.
