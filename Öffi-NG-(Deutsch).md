@@ -210,6 +210,8 @@ führen lassen.
   Dazu gibt es im Action-Bar einen zusätzlichen Button, um die Kartenanzeige ein- und auszuschalten.
 - Die **Pixel-Auflösung der Kartendarstellung** kann in den Einstellungen angepasst werden,
   um mehr oder weniger Details zu sehen, bei gleichzeitiger Veränderung der Schriftgröße in der Karte.
+- Fahrtrouten können in externen Karten-Apps angezeigt werden.
+  Dazu gibt es einen Menüpunkt im Teilen-Menü in der Trip-Detail-Ansicht.
 - Durch Klick auf das "H"-Symbol der Abfahrt- oder Ankunft-Haltestelle wird deren
   **Koordinate als Adresse bei der Verbindungssuche** verwendet.
   Dadurch wird nicht die Abfahrt an der Haltestelle erzwungen, sondern ggf. auch ein Fußweg

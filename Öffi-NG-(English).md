@@ -180,6 +180,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   There is a new button in the action bar to toggle the map on or off.
 - You can adapt the pixel resolution for map views in the settings, thereby showing more or less details,
   while simultaneously changing the font size inside the map.
+- Journey routes can be shown in external map apps.
+  There is an item in the sharing menu on the trip details view.
 - By clicking on the "H"-Symbol of the departure or arrival station, you can use the address of
   the station for the connection search. This way, the search is not bound to that station but
   may also include a foot walk to another station.
