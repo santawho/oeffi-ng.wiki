@@ -182,6 +182,9 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   while simultaneously changing the font size inside the map.
 - Journey routes can be shown in external map apps.
   There is an item in the sharing menu on the trip details view.
+- When enabling location tracking in the trip details view, the times will be calculated from
+  the current position and the current time and shown in magenta color, instead of the
+  times from the network provider.
 - By clicking on the "H"-Symbol of the departure or arrival station, you can use the address of
   the station for the connection search. This way, the search is not bound to that station but
   may also include a foot walk to another station.
