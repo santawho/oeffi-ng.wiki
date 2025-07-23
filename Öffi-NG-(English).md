@@ -157,12 +157,16 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - The navigator is also shown on the lock screen, then automatically showing the next navigation
       instruction.
     - In order to terminate the navigator click the clear button (cross icon).
-    - A permanent notification is created besides the nvigation window.
+    - A permanent notification is created besides the navigation window.
         - It will be updated with new information from the timetable provider.
         - The look resembles the one of the next event display of the navigation window.
         - A sound signal is played whenever there is a change of the estimated time or departure
           track, as well as 6 und 2 minutes prior to the next event. The sound can be changed in the
           Android settings.
+    - You can optionally activate a start of journey alarm, where you can set the number of minutes
+      the alarm will be fired in advance of the departure at the first station.
+      Additionally a default time can be set for each particular station, which will automatically
+      activate the alarm on future journeys.
     - more functions to come in the future.
 - The trip details view has a new function to share the itinerary including a link,
   that can be used by the recipient to load an open the journey in Öffi-NG.

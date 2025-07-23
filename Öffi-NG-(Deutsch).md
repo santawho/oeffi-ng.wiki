@@ -190,6 +190,10 @@ führen lassen.
         - Das Aussehen entspricht der Anzeige der nächsten Aktion im Navigationsfenster
         - Wenn sich die erwartete Zeit oder das Abfahrtsgleis ändert, sowie 6 und 2 Minuten vor der
           erwarteten Zeit wird ein **Signalton** abgespielt.
+    - Man kann optional einen Alarm zum Beginn der Reise setzen, wobei man die Anzahl der Minuten
+      setzt, zu denen der Alarm vor der Abfahrt an der ersten Station ausgelöst wird.
+      Zusätzlich kann pro einzelner Station eine Standardzeit festgelegt werden, die danach
+      den Alarm bei zukünftigen Reisen automatisch aktiviert.
     - **mehr Funktionen** in Zukunft **geplant**.
 - In der Trip-Details-Ansicht gibt es eine weitere Funktion zum **Teilen der Reise inklusive einem Link**,
   mit dem der Empfänger diese Reise in Öffi-NG laden und öffnen kann.
