@@ -163,10 +163,10 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
         - A sound signal is played whenever there is a change of the estimated time or departure
           track, as well as 6 und 2 minutes prior to the next event. The sound can be changed in the
           Android settings.
-    - You can optionally activate a start of journey alarm, where you can set the number of minutes
-      the alarm will be fired in advance of the departure at the first station.
-      Additionally a default time can be set for each particular station, which will automatically
-      activate the alarm on future journeys.
+    - You can optionally activate travel alarms, where you can set the number of minutes
+      the alarm will be fired in advance of the departure or arrival at each station.
+      Additionally, default times can be set and even for each particular station at the start or a journey.
+      These defaults will automatically activate the alarm on future journeys.
     - more functions to come in the future.
 - The trip details view has a new function to share the itinerary including a link,
   that can be used by the recipient to load an open the journey in Öffi-NG.
