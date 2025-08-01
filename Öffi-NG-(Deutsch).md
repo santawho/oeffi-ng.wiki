@@ -184,6 +184,9 @@ führen lassen.
       definitiv nicht mehr fährt.
     - Der Navigator wird auch auf dem **Sperrbildschirm** angezeigt. (Berechtigung erteilen!)
       Dabei wird automatisch auf die Anzeige der nächsten Navigationsanweisung geschaltet.
+      Während der Navigator auf dem Sperrbildschirm angezeigt wird, kann durch langes Tippen
+      der Bildschirm wieder ausgeschaltet werden. Dazu muss jedoch in den Einstellungen die
+      "Bedienungshilfe" im System aktiviert werden.
     - Um den Navigator zu **beenden** muss der **Clear-Button** (Kreuz-Symbol) verwendet werden.
     - Neben dem Navigationsfenster wird eine **permanente Benachrichtigung** erzeugt.
         - Diese wird im **Hintergrund** mit neuen Daten vom Fahrplan-Provider **erneuert**.

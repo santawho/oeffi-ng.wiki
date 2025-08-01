@@ -155,7 +155,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       eventually start a new navigation on the alternative route. Then there will be 2 active
       navigator windows und you can close the one for the route you will not travel any longer.
     - The navigator is also shown on the lock screen, then automatically showing the next navigation
-      instruction.
+      instruction. While being shown on the lock screen, a long tap will shut off the display again.
+      This however requires to enable the accessibility service in the settings.  
     - In order to terminate the navigator click the clear button (cross icon).
     - A permanent notification is created besides the navigation window.
         - It will be updated with new information from the timetable provider.
