@@ -62,6 +62,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Phone numbers in additional information are clickable and open the phone app.
 - Station menu with additional function to open an informational page about the station, if provided
   by the network.
+- New product type "replacement service" (train replaced by bus), shown with unique color.
+  Right now implemented by DB providers only. 
 - By clicking on a line number in trip details or station departure views, the complete run of the
   train (tram, bus, etc.) is shown including all stops, if the provider supports this.
   This function is based on an extension of the Public-Transport-Enabler library.

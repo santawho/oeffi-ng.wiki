@@ -85,6 +85,8 @@ führen lassen.
 - In den Popup-Menüs zu **Stationen** gibt es den Punkt "**Infoseite öffnen**", falls der Provider einen
   Link bereitstellt. Damit wird im Web-Browser weitere Information über den Bahnhof angezeigt.
   Bisher nur bei "Deutsche Bahn (Web und Movas)".
+- Neuer Produkttyp "Ersatzverkehr" (Zug ersetzt durch Bus), angezeigt durch eigenständige Farbe.
+  Bisher verfügbar bei "Deutsche Bahn (Web und Movas)".
 - Sowohl in der Trip-Details-Ansicht, als auch in der Abfahrtsliste, kann man auf die **Liniennummer
   klicken**. Damit wird der **gesamte Zuglauf angezeigt** (a.k.a. Journey-Anzeige), sofern der Provider
   dies unterstützt. Dies basiert auf einer Erweiterung der Public-Transport-Enabler-Library.
