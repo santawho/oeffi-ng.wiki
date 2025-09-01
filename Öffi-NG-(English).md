@@ -60,6 +60,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Hyper-links in additional information are clickable and open the web browser.
 - URLs in additional information are clickable and open the web browser.
 - Phone numbers in additional information are clickable and open the phone app.
+- The additional information is shown collapsed by default, but can be clicked to open them.
 - Station menu with additional function to open an informational page about the station, if provided
   by the network.
 - New product type "replacement service" (train replaced by bus), shown with unique color.

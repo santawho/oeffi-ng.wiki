@@ -82,6 +82,8 @@ führen lassen.
 - **Links zu den Zusatzinfos sind klickbar** und öffnen die Seite im Browser
 - **URLs innerhalb der Zusatzinfos sind klickbar** und öffnen die Seite im Browser
 - **Telefonnummern (AST, Rufbus) innerhalb der Zusatzinfos sind klickbar** und öffnen die Telefon-App
+- Die **Zusatzinfos werden standardmäßig verkürzt angezeigt**, um Platz zu sparen,
+  können aber **durch einen Klick aufgeklappt werden**.
 - In den Popup-Menüs zu **Stationen** gibt es den Punkt "**Infoseite öffnen**", falls der Provider einen
   Link bereitstellt. Damit wird im Web-Browser weitere Information über den Bahnhof angezeigt.
   Bisher nur bei "Deutsche Bahn (Web und Movas)".
