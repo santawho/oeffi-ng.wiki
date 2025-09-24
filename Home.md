@@ -10,6 +10,11 @@ See details in [English](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-
 
 [Liste der Änderungen für **deutsche** Anwender](https://github.com/santawho/oeffi-ng/wiki/%C3%96ffi-NG-(Deutsch)) (Change list for German users)
 
+## Discussions
+
+There is a public Matrix group at https://matrix.to/#/#oeffi-ng:matrix.org .
+And of course, you may add issues on the Github repository.
+
 ## Disclaimer
 
 The current state of the project is "_continuous beta_". That means: be prepared for

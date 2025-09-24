@@ -2,6 +2,11 @@ This is an enhanced Version of the Android App *Öffi -- King of the Time-table 
 see <https://oeffi.schildbach.de/> and <https://gitlab.com/oeffi/oeffi>) by Andreas Schildbach, with
 the changes listed below.
 
+## Discussions
+
+There is a public Matrix group at https://matrix.to/#/#oeffi-ng:matrix.org .
+And of course, you may add issues on the Github repository.
+
 ## Disclaimer
 
 The current state of the project is "_continuous beta_". That means:

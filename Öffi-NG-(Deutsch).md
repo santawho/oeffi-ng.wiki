@@ -2,6 +2,11 @@ Dies ist eine erweiterte Version der Android-App *Öffi -- Der König des Fahrpl
 siehe <https://oeffi.schildbach.de/> und <https://gitlab.com/oeffi/oeffi>) von Andreas Schildbach,
 die unten genannte Änderungen enthält.
 
+## Diskussion
+
+Es gibt eine öffentliche Matrix Gruppe unter https://matrix.to/#/#oeffi-ng:matrix.org .
+Und natürlich kannst Du Issues im Github Repository erstellen.
+
 ## Ausschlussklausel
 
 Der aktuelle Stand dieses Projekts ist "_fortlaufende Beta_". Das bedeutet:
