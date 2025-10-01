@@ -223,6 +223,21 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - "(TIME)" is an optional time specification:
       - examples: "at 12 o'clock", "at twelve thirteen", "in one minute", "in ten minutes", "in one hour", "in two hours"
     - _Note: English speech recognition needs further testing by willing beta-testers_
+- Timezone support:
+    - Öffi now handles timestamps treating timezone information if applicable.
+    - Within preferences you can choose:
+        - System: all timestamps are shown in the timezone, which has been set on the device by the user.
+          This corresponds to the old behaviour of Öffi.
+        - Network: timestamps coming from the network or being related to it, especially transit events,
+          will be shown in the timezone of the network provider.
+        - Location: timestamps, which have been delivered by the network and include specific timezone information,
+          will be shown with that.
+          This is especially useful for journeys crossing timezone boundaries.
+          This is the new default behaviour.
+    - In order to utilize location-based timestamps, this must be supported by the network provider.
+        - Providers based on DB-Web (eg. Deutschlandticket), do not support this.
+          There will be unexpected effects for journeys crossing timezone boundaries.
+        - International journeys are supported by the provider "Deutsche Bahn International".
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
 - Many fixes for known problems in existing functions.

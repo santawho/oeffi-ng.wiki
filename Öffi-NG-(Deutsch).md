@@ -256,6 +256,20 @@ führen lassen.
       - "(ZEIT) Abfahrten in Köln Hauptbahnhof"
     - "(ZEIT)" ist eine optionale Zeitangabe:
       - Beispiele: "um 12 Uhr", "um 12 Uhr 13", "in einer Stunde", "in 2 Stunden", "in 1 Minute", "in 30 Minuten" 
+- Unterstützung von **Zeitzonen**:
+    - Öffi behandelt Zeitangaben nun sofern möglich mit Berücksichtigung zugehöriger Zeitzonen.
+    - In den **Einstellungen** gibt es dazu die Auswahl
+      - System: alle Zeitangaben werden in der Zeitzone angezeigt, die der Anwender im Gerät eingestellt hat.
+        Dies entspricht dem alten Verhalten von Öffi.
+      - Verkehrsnetz: Zeitangaben, die vom Netzwerk kommen oder damit zu tun haben, also insbesondere von Fahrtereignissen,
+        werden in der Zeitzone des Netzwerk-Providers angezeigt.
+      - Lokation: Zeitangaben, die vom Netzwerk mit einer Zeitzone geliefert wurden, werden auch mit dieser angezeigt.
+        Das ist insbesondere bei Fahrten über Zeitzonengrenzen sinnvoll.
+        Dies ist das neue Standardverhalten.
+    - Für die Verwendung lokationsbezogener Zeitstempel, muss dies vom jeweiligen Netzwerk-Provider unterstützt werden.
+      - Provider, die auf DB-Web basieren (z.B. Deutschlandticket), unterstützen dies nicht.
+        Hier gibt es bei Fahrten mit Zeitzonenwechsel unerwünschte Effekte.
+      - Für internationale Fahrten kann z.B. der Provider "Deutsche Bahn International" verwendet werden.
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.
