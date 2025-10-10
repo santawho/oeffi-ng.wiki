@@ -105,6 +105,8 @@ führen lassen.
   verwendet beim **Öffnen eines Trips aus der Such-Historie**, wodurch dieser mit aktuellen Daten gezeigt wird.
   Dies ist momentan implementiert bei "Deutsche Bahn (Web und Movas)" und Non-Legacy-HAFAS-basierten Providern.
 - In der **Trip-Übersicht** ist nun der **Reload-Button** voll wirksam.
+- Dort wo es einen Action-Button zum Neuladen der angezeigten Daten gibt, wird nun auch das
+  **Neuladen durch Herunterziehen (Swipe To Refresh)** ausgelöst.
 - In der **Trip-Übersicht** werden nun zusätzlich **relative (verbleibende) Zeiten**
   und die **Gleise** für den Fahrtantritt angezeigt.
 - In der Trip-Übersicht wird eine zusätzliche **Zeitlinie in blau** angezeigt, wenn mit einer anderen

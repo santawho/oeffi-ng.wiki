@@ -80,6 +80,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   thereby refreshing its data. This is currently implemented for these providers:
   Non-Legacy-HAFAS-based, DB providers.
 - The reload button in the trip overview display is now functional.
+- Wherever there is a reload button, you can now also use the swipe to refresh gesture. 
 - The trip overview additionally shows relative (remaining) times und platform information for the
   initial legs.
 - The trip overview shows an additional blue time line, when searching with a different time other
