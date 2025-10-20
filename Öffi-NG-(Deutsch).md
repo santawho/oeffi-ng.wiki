@@ -204,6 +204,12 @@ führen lassen.
         - Das Aussehen entspricht der Anzeige der nächsten Aktion im Navigationsfenster
         - Wenn sich die erwartete Zeit oder das Abfahrtsgleis ändert, sowie 6 und 2 Minuten vor der
           erwarteten Zeit wird ein **Signalton** abgespielt.
+    - Die **letzten Ereignisse** werden auf einer weiteren Seite neben der Ansicht des Fahrtverlaufs
+      und der nächsten Anweisung angezeigt. Zwischen den Seiten kann man durch rechts bzw. links
+      Wischen wechseln.
+    - Die nächste Anweisung kann auch **per Sprache angesagt** werden, wobei man einstellen kann, ob
+      dies nie, immer, oder nur bei angeschlossenen Kopfhörern (um die Mitreisenden nicht zu stören)
+      passieren soll.
     - Man kann optional **Reisewecker** aktivieren, wobei man die Anzahl der Minuten
       setzt, zu denen der Wecker vor der Abfahrt oder Ankunft an einer Station ausgelöst wird.
       Zusätzlich können Standardzeiten festgelegt werden, für den Beginn der Reise sogar pro einzelner Station.

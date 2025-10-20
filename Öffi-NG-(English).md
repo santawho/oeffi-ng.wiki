@@ -173,6 +173,11 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
         - A sound signal is played whenever there is a change of the estimated time or departure
           track, as well as 6 und 2 minutes prior to the next event. The sound can be changed in the
           Android settings.
+    - The log of recent navigation events is shown on a separate page besides the itinerary and the
+      next action. You can switch to the other pages by swipen right of left.
+    - The next navigation instruction can be output using text-to-speech. You can set up whether
+      this should be done never, always, or only when headphones are connected (in order to not disturb
+      fellow travelers).
     - You can optionally activate travel alarms, where you can set the number of minutes
       the alarm will be fired in advance of the departure or arrival at each station.
       Additionally, default times can be set and even for each particular station at the start or a journey.
