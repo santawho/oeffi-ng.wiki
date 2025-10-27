@@ -112,6 +112,7 @@ führen lassen.
 - In der Trip-Übersicht wird eine zusätzliche **Zeitlinie in blau** angezeigt, wenn mit einer anderen
   Zeit als der aktuellen gesucht wurde. Weiterhin werden die Zeitangaben an den Linien teils am
   rechten Rand eingeblendet, um die Überdeckung mit den Verbindungen zu vermeiden.
+- In der **Trip-Übersicht** wird die **Fahrtdauer** pro Trip oben angezeigt.
 - In der **Trip-Übersicht** wird der (geringste verfügbare) **Fahrpreis** pro Trip oben angezeigt.
 - In der Trip-Details-Ansicht gibt es für jeden Übergang eine **textuelle Anschlussbewertung**. Dadurch
   muss der Nutzer nicht selbst die vielen Zeiten rechnerisch in Beziehung setzen.

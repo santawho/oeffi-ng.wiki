@@ -86,6 +86,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The trip overview shows an additional blue time line, when searching with a different time other
   than the current time. The time labels have moved to the right when appropriate in order to not
   overlap with the route bars.
+- The trip overview shows the duration for each trip at the top.
 - The trip overview shows the (lowest available) fare price for each trip at the top.
 - The trip details view now includes a textual evaluation for each transfer, e.g. with remaining
   time etc.
