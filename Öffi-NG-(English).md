@@ -88,6 +88,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   overlap with the route bars.
 - The trip overview shows the duration for each trip at the top.
 - The trip overview shows the (lowest available) fare price for each trip at the top.
+- The trip details view shows the duration for each public transportation leg.
 - The trip details view now includes a textual evaluation for each transfer, e.g. with remaining
   time etc.
 - The trip details view uses different background colors in order to distinguish public transport
