@@ -123,10 +123,10 @@ führen lassen.
 - In Trip-Details werden **geänderte Gleise** hervor gehoben.
 - In Trip-Details werden die **Ortsnamen angezeigt**, wenn ein Bus über verschiedene Orte fährt.
 - In der Liste der früheren Verbindungsanfragen wird auch die **Via-Station gespeichert**.
-- Einträge in der Liste der früheren Verbindungsanfragen können gelöscht oder als Favorit markiert werden,
-  indem sie nach links oder rechts gewischt werden.
-- Beim Löschen aller Einträge der Liste der früheren Verbindungsanfragen kann der Nutzer entscheiden,
-  ob wirklich alle oder nur nicht-favorisierte Einträge gelöscht werden sollen.
+- Einträge in der Liste der **früheren Verbindungsanfragen** können gelöscht oder als Favorit markiert werden,
+  indem sie nach links oder rechts **gewischt werden**.
+- Beim **Löschen aller Einträge** der Liste der früheren Verbindungsanfragen kann der Nutzer **entscheiden**,
+  ob wirklich alle oder **nur nicht-favorisierte Einträge** gelöscht werden sollen.
 - Im Kontextmenü der Stationen in der Trip-Details-Ansicht gibt es den neuen Punkt
   "**Verbindung über hier**".
 - Die **Liste der Tarife** in der Trip-Details-Ansicht kann ein- und ausgeschaltet werden.
