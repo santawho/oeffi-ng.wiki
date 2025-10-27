@@ -99,6 +99,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The trip details view shows names of towns and villages when a bus iterates different localities.
 - The via station is saved in the query history.
 - Entries from the query history can be removed or marked as favorite by swiping left or right.
+- When removing all entries from the query history the user can decide, whether really all
+  or only non-favorized entries shall be removed.
 - The context menu of the stations in the trip details view has a new item "connection via here".
 - The list of fares in the trip details view can be toggled on and off.
 - VRS provider: fix incorrect walking times.
