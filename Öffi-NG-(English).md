@@ -81,6 +81,9 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   Non-Legacy-HAFAS-based, DB providers.
 - The reload button in the trip overview display is now functional.
 - Wherever there is a reload button, you can now also use the swipe to refresh gesture. 
+- The preferences in the "direction" section now feature an additional checkmark for
+  travelling with a bicycle. This will show additional information, useful if you want to
+  carry a bicycle on public transport.
 - The trip overview additionally shows relative (remaining) times und platform information for the
   initial legs.
 - The trip overview shows an additional blue time line, when searching with a different time other
@@ -88,7 +91,13 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   overlap with the route bars.
 - The trip overview shows the duration for each trip at the top.
 - The trip overview shows the (lowest available) fare price for each trip at the top.
+- The trip overview shows an indicator for each trip at the top, whether all public transport legs
+  either are wheelchair accessible or permit bicycle carriage. These indicators are only shown when
+  the respective mode of travelling is configured in the preferences.
 - The trip details view shows the duration for each public transportation leg.
+- The trip details view shows indicators for each public transport leg, whether they are
+  wheelchair accessible or permit bicycle carriage. These indicators are only shown when
+  the respective mode of travelling is configured in the preferences.
 - The trip details view now includes a textual evaluation for each transfer, e.g. with remaining
   time etc.
 - The trip details view uses different background colors in order to distinguish public transport

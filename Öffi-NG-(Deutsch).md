@@ -107,6 +107,8 @@ führen lassen.
 - In der **Trip-Übersicht** ist nun der **Reload-Button** voll wirksam.
 - Dort wo es einen Action-Button zum Neuladen der angezeigten Daten gibt, wird nun auch das
   **Neuladen durch Herunterziehen (Swipe To Refresh)** ausgelöst.
+- Im Bereich "Verbindungen" in den Einstellungen gibt es eine zusätzliche Option zum **Reisen mit Fahrrad**.
+  Dadurch werden zusätzliche Informationen angezeigt, die nützlich sind, wenn man ein Fahrrad mitnehmen möchte. 
 - In der **Trip-Übersicht** werden nun zusätzlich **relative (verbleibende) Zeiten**
   und die **Gleise** für den Fahrtantritt angezeigt.
 - In der Trip-Übersicht wird eine zusätzliche **Zeitlinie in blau** angezeigt, wenn mit einer anderen
@@ -114,7 +116,15 @@ führen lassen.
   rechten Rand eingeblendet, um die Überdeckung mit den Verbindungen zu vermeiden.
 - In der **Trip-Übersicht** wird die **Fahrtdauer** pro Trip oben angezeigt.
 - In der **Trip-Übersicht** wird der (geringste verfügbare) **Fahrpreis** pro Trip oben angezeigt.
+- In der **Trip-Übersicht** werden für jede Verbindung Symbole angezeigt, die zeigen, ob die Reise
+  in allen Abschnitten entweder **barrierefrei** ist oder ein **Fahrrad mitgenommen** werden kann.
+  Die Symbole werden jedoch nur gezeigt, wenn in den Einstellungen der entsprechende Reisemodus
+  aktiviert wurde.
 - In der Trip-Details-Ansicht wird die **Dauer der Fahrtabschnitte** angezeigt.
+- In der Trip-Details-Ansicht werden für jeden Verbindungsabschnitt Symbole angezeigt, die zeigen,
+  ob der Abschnitt **barrierefrei** ist oder ein **Fahrrad mitgenommen** werden kann.
+  Die Symbole werden jedoch nur gezeigt, wenn in den Einstellungen der entsprechende Reisemodus
+  aktiviert wurde.
 - In der Trip-Details-Ansicht gibt es für jeden Übergang eine **textuelle Anschlussbewertung**. Dadurch
   muss der Nutzer nicht selbst die vielen Zeiten rechnerisch in Beziehung setzen.
 - In der Trip-Details-Ansicht werden **abgestufte Hintergrundfarben** verwendet, um Fahrten und
