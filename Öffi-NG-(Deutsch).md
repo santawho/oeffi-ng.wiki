@@ -224,6 +224,7 @@ führen lassen.
     - Die nächste Anweisung kann auch **per Sprache angesagt** werden, wobei man einstellen kann, ob
       dies nie, immer, oder nur bei angeschlossenen Kopfhörern (um die Mitreisenden nicht zu stören)
       passieren soll.
+    - Die **Lautstärke** bei Ausgabe über den Medienkanal kann einstellbar angehoben werden.
     - Man kann optional **Reisewecker** aktivieren, wobei man die Anzahl der Minuten
       setzt, zu denen der Wecker vor der Abfahrt oder Ankunft an einer Station ausgelöst wird.
       Zusätzlich können Standardzeiten festgelegt werden, für den Beginn der Reise sogar pro einzelner Station.

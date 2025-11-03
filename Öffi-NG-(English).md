@@ -191,6 +191,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - The next navigation instruction can be output using text-to-speech. You can set up whether
       this should be done never, always, or only when headphones are connected (in order to not disturb
       fellow travelers).
+    - The volume may be amplified (configurable in settings) when playing over the media channel.
     - You can optionally activate travel alarms, where you can set the number of minutes
       the alarm will be fired in advance of the departure or arrival at each station.
       Additionally, default times can be set and even for each particular station at the start or a journey.
