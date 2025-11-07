@@ -151,6 +151,9 @@ führen lassen.
   ohne dass man durch die Suche und Anzeige der nahegelegenen Haltestelle gehen muss.
 - In der Anzeige der nahegelegenen Haltestellen muss zum **Wechsel zu den Favoriten** nicht mehr das
   Menü mit nur einem Menüpunkt geöffnet werden.
+- Die **Suchfunktion** in der Anzeige der **nahegelegenen Haltestellen** wurde geändert, so dass hier
+  nun lokal nach der Eingabe gefiltert wird, wobei nicht nur nach Haltestellennamen gesucht werden kann,
+  sondern auch nach Linienbezeichnungen, z.B. "U1"
 - In der Auswahl der Favoriten gibt es jetzt die Möglichkeit, einen **neuen Favoriten anzulegen**. und
   dafür nach einer Station zu suchen.
 - Auch **Adressen** können jetzt **als Favorit** gespeichert werden.
@@ -160,6 +163,9 @@ führen lassen.
   durchgestrichen. Diese Halte können durch einen Button ausgeblendet werden.
 - In der Anzeige der **Abfahrten einer Haltestelle** können nun die äquivalenten Haltestellen ausgewählt werden.
   So können z.B. auch die Abfahrten von Bussen an einem Bahnhalt sichtbar gemacht werden.
+- Von der Anzeige der **Abfahrten einer Haltestelle** kann man nun durch einen neuen **"Radar"-Button**
+  zu den nahegelegenen Abfahrten wechseln, wodurch auch Abfahrten in der Nachbarschaft der ursprünglichen
+  Haltestelle sichtbar werden.
 - Beim Öffnen der Anzeige der **Abfahrten einer Haltestelle** aus der Trip-Details-Ansicht werden
   nun die Abfahrten angezeigt, **die nach der Zeit der Ankunft stattfinden**
   statt denen zur Zeit der Abfrage ("jetzt").

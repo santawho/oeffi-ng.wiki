@@ -123,6 +123,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   departures for a single station.
 - Switching from nearby stations to favorite stations does not any longer require to open a menu
   with only one item.
+- The search function in the nearby stations view has changed: it is now a local filter, where you
+  can not only search for stations names, but for line number (e.g. "U1), too. 
 - Within the favorite station selection dialog it is now possible to add a new favorite by searching
   for it by name.
 - It is now also possible to add an address as favorite.
@@ -131,6 +133,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The station departure view now shows cancelled departures as striked through. These departures
   can be hidden from the view via a toggle button.
 - The station departure view now makes the equivalent stations selectable.
+- You can change from the station departure view to the nearby departures using the new "radar" button,
+  thus showing departures in the neighborhood of the station, too.
 - When opening the station departure view from the trip details view, it now shows departures after
   the arrival time, instead of the time of the request ("now").
 - The station departure view now shows place names of destinations which are outside the stations place.
