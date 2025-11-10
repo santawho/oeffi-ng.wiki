@@ -299,6 +299,12 @@ führen lassen.
       - Provider, die auf DB-Web basieren (z.B. Deutschlandticket), unterstützen dies nicht.
         Hier gibt es bei Fahrten mit Zeitzonenwechsel unerwünschte Effekte.
       - Für internationale Fahrten kann z.B. der Provider "Deutsche Bahn International" verwendet werden.
+- Neue Funktion: **Fahrermodus**
+    - Wenn eine Fahrt verfolgt wird, dann wird automatisch die Ortung aktiviert.
+    - Wenn eine Fahrt angezeigt wird, wird der Button zum Starten der Navigation bis zur Endhaltestelle angezeigt.
+    - In der Anzeige des Fahrtverlaufs öffnet ein Klick auf eine Station die Anzeige der dortigen Abfahrten.
+      Das Kontextmenü kann weiterhin über langes Halten geöffnet werden.
+    - ... weitere in Zukunft ...
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.

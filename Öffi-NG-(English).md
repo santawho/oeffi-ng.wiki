@@ -262,6 +262,12 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
         - Providers based on DB-Web (eg. Deutschlandticket), do not support this.
           There will be unexpected effects for journeys crossing timezone boundaries.
         - International journeys are supported by the provider "Deutsche Bahn International".
+- New application function: **Drivers' Mode**
+    - Location tracking will be activated automatically when showing a journey.
+    - When showing a journey, the button to start navigation to the journey's destination will be visible.
+    - When tapping a stop in the trip details view, it will open the list of departures at this stop.
+      The context menu can still be opened by long tapping.
+    - ... more in the future ...
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
 - Many fixes for known problems in existing functions.
