@@ -120,6 +120,8 @@ führen lassen.
   in allen Abschnitten entweder **barrierefrei** ist oder ein **Fahrrad mitgenommen** werden kann.
   Die Symbole werden jedoch nur gezeigt, wenn in den Einstellungen der entsprechende Reisemodus
   aktiviert wurde.
+- In den Einstellungen für die Verbindungssuche gibt es einen neuen Parameter für die
+  **maximale Laufwege-Distanz**.
 - In der Trip-Details-Ansicht wird die **Dauer der Fahrtabschnitte** angezeigt.
 - In der Trip-Details-Ansicht werden für jeden Verbindungsabschnitt Symbole angezeigt, die zeigen,
   ob der Abschnitt **barrierefrei** ist oder ein **Fahrrad mitgenommen** werden kann.
@@ -255,11 +257,11 @@ führen lassen.
   Dazu gibt es im Action-Bar einen zusätzlichen Button, um die Kartenanzeige ein- und auszuschalten.
 - Die **Pixel-Auflösung der Kartendarstellung** kann in den Einstellungen angepasst werden,
   um mehr oder weniger Details zu sehen, bei gleichzeitiger Veränderung der Schriftgröße in der Karte.
-- Fahrtrouten können in externen Karten-Apps angezeigt werden.
+- **Fahrtrouten** können **in externen Karten-Apps** angezeigt werden.
   Dazu gibt es einen Menüpunkt im Teilen-Menü in der Trip-Detail-Ansicht.
 - Wenn in der Trip-Details-Ansicht das Location-Tracking eingeschaltet ist, werden aus der
-- aktuellen Position und der aktuellen Zeit berechnete Zeiten angezeigt, statt der
-  vom Netzwerk-Provider gelieferten Zeiten.
+  aktuellen Position und der aktuellen Zeit **berechnete Zeiten** in magenta angezeigt,
+  zusätzlichstatt zu den vom Netzwerk-Provider gelieferten Zeiten.
 - Durch Klick auf das "H"-Symbol der Abfahrt- oder Ankunft-Haltestelle wird deren
   **Koordinate als Adresse bei der Verbindungssuche** verwendet.
   Dadurch wird nicht die Abfahrt an der Haltestelle erzwungen, sondern ggf. auch ein Fußweg

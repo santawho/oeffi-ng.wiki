@@ -84,6 +84,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The preferences in the "direction" section now feature an additional checkmark for
   travelling with a bicycle. This will show additional information, useful if you want to
   carry a bicycle on public transport.
+- The preferences in the "direction" section now feature an additional setting for
+  the maximum walk distance.
 - The trip overview additionally shows relative (remaining) times und platform information for the
   initial legs.
 - The trip overview shows an additional blue time line, when searching with a different time other
@@ -220,7 +222,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Journey routes can be shown in external map apps.
   There is an item in the sharing menu on the trip details view.
 - When enabling location tracking in the trip details view, the times will be calculated from
-  the current position and the current time and shown in magenta color, instead of the
+  the current position and the current time and shown in magenta color, additionally to the
   times from the network provider.
 - By clicking on the "H"-Symbol of the departure or arrival station, you can use the address of
   the station for the connection search. This way, the search is not bound to that station but
