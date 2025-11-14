@@ -120,6 +120,9 @@ führen lassen.
   in allen Abschnitten entweder **barrierefrei** ist oder ein **Fahrrad mitgenommen** werden kann.
   Die Symbole werden jedoch nur gezeigt, wenn in den Einstellungen der entsprechende Reisemodus
   aktiviert wurde.
+- Die Verwendung von **netzwerk-spezifischen Linienfarben** in der Trip-Übersicht kann
+  in den Einstellungen abgeschaltet werden. Dadurch ergibt sich eine einheitliche Darstellung
+  in allen Netzen.
 - In den Einstellungen für die Verbindungssuche gibt es einen neuen Parameter für die
   **maximale Laufwege-Distanz**.
 - In der Trip-Details-Ansicht wird die **Dauer der Fahrtabschnitte** angezeigt.
@@ -129,12 +132,18 @@ führen lassen.
   aktiviert wurde.
 - In der Trip-Details-Ansicht gibt es für jeden Übergang eine **textuelle Anschlussbewertung**. Dadurch
   muss der Nutzer nicht selbst die vielen Zeiten rechnerisch in Beziehung setzen.
+  Sofern vorhanden wird informiert, dass der **Umstieg am gleichen Bahnsteig** stattfindet.
+  Die Symbole für Fußwege zeigen die **erforderliche "Geschwindigkeit"** (gehen, stehen und warten,
+  rennen, sprinten)
 - In der Trip-Details-Ansicht werden **abgestufte Hintergrundfarben** verwendet, um Fahrten und
   Übergänge sowie den zeitlich aktuellen Abschnitt hervorzuheben.
 - In der Trip-Details-Ansicht wird die **verbleibende Restzeit** des aktuellen Abschnitts angezeigt.
 - Wenn man in der Trip-Details-Ansicht auf die verbleibende Restzeit klickt, wird in großen
   Buchstaben (für Halb-Blinde lesbar) die **nächste Navigationsanweisung** angezeigt.
 - In Trip-Details werden **geänderte Gleise** hervor gehoben.
+- Bei Umstiegen mit Wechsel der Haltestelle wird in den Trip-Details beim **Klicken des Karten-Symbols**
+  nun direkt die interne Karte geöffnet und auf den relevanten Bereich gezoomt. Das Kontextmenü
+  zum Öffnen der externen oder auch internen Karte öffnet sich durch langes Halten des Symbols.
 - In Trip-Details werden die **Ortsnamen angezeigt**, wenn ein Bus über verschiedene Orte fährt.
 - In der Liste der früheren Verbindungsanfragen wird auch die **Via-Station gespeichert**.
 - Einträge in der Liste der **früheren Verbindungsanfragen** können gelöscht oder als Favorit markiert werden,

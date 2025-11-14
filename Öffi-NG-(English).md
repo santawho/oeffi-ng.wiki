@@ -84,6 +84,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The preferences in the "direction" section now feature an additional checkmark for
   travelling with a bicycle. This will show additional information, useful if you want to
   carry a bicycle on public transport.
+- There is a new setting to disable the use of network specific line colors.
 - The preferences in the "direction" section now feature an additional setting for
   the maximum walk distance.
 - The trip overview additionally shows relative (remaining) times und platform information for the
@@ -101,7 +102,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   wheelchair accessible or permit bicycle carriage. These indicators are only shown when
   the respective mode of travelling is configured in the preferences.
 - The trip details view now includes a textual evaluation for each transfer, e.g. with remaining
-  time etc.
+  time etc. There also is information about when the transfer is on the same platform.
+  The walk icons reflect the required "speed".
 - The trip details view uses different background colors in order to distinguish public transport
   and transfer sections and the current section.
 - The trip details view shows the remaining time of the current section.
@@ -109,6 +111,9 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   in large letters (even readable by the half-blinds).
 - The sections of a trip in the details view are rendered with different background colors.
 - The track information in trip details is highlighted when changed.
+- Tapping the map icon on transfers to a different station now opens the internal map immediately
+  focussing on the relevant area. The context menu may still be opened by long tapping to open
+  the external or internal map.
 - The trip details view shows names of towns and villages when a bus iterates different localities.
 - The via station is saved in the query history.
 - Entries from the query history can be removed or marked as favorite by swiping left or right.
