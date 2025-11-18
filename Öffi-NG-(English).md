@@ -222,25 +222,41 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   Furthermore sharing a location from Google Maps is now possible, too.
 - It is now possible to show maps in portrait mode, too.
   There is a new button in the action bar to toggle the map on or off.
+  There is a new button in the map to close it.
 - You can adapt the pixel resolution for map views in the settings, thereby showing more or less details,
   while simultaneously changing the font size inside the map.
 - Journey routes can be shown in external map apps.
   There is an item in the sharing menu on the trip details view.
 - When enabling location tracking in the trip details view, the times will be calculated from
   the current position and the current time and shown in magenta color, additionally to the
-  times from the network provider.
+  times from the network provider. The times are shown on two lines by default, but may be
+  shown in compact form on one line, if the times are not significantly different from those
+  from the network, and provided that this function has been enabled in the settings.
+- Tapping the time of a stop row in the trip details view shows all available time information
+  details.
 - By clicking on the "H"-Symbol of the departure or arrival station, you can use the address of
   the station for the connection search. This way, the search is not bound to that station but
   may also include a foot walk to another station.
 - When switching the network provider, the locations are taken over (as address) to enable searching
   for the same connection using the other provider.
-- New application function: **Alternate location search**
+- New application function: Alternate location search
     - you can now use an alternate provider for searching for locations
     - the location inputs on the connection search screen provide a menu item,
       which switches the search to the alternate provider for the next search operation.
     - However, it is not possible to search for stations, just addresses.
     - There is a new class hierarchy in Public Transport Enabler (PTE)
     - As a first provider, Nominatim has been implemented
+- The time input and the "Go" button are now shown above the location inputs, which
+  can be changed in the settings.
+- Improvements of the date and time input:
+  - date and time picker dialogs do not require to tap Ok anymore
+  - when time and date are required by the selected mode, the app automatically shows the picker dialogs
+  - long tapping the button for selecting the time input mode toggles between "now" and
+    "depart at ..." and automatically asks for the time
+- The location inputs show buttons to select the current location, choose from contacts and favorites,
+  and activate the alternate search function.
+- Contact addresses are now resolved on all network providers.
+- Location suggestions are now taken from the favorites, too.
 - The splash screen was added explicitly, thereby showing it also e.g. on MIUI devices on Android 12. 
 - New application function: Voice Commands
     - Available, wenn activated in settings, and speech recognition must be installed on the device.
@@ -269,7 +285,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
         - Providers based on DB-Web (eg. Deutschlandticket), do not support this.
           There will be unexpected effects for journeys crossing timezone boundaries.
         - International journeys are supported by the provider "Deutsche Bahn International".
-- New application function: **Drivers' Mode**
+- New application function: Drivers' Mode
     - Location tracking will be activated automatically when showing a journey.
     - When showing a journey, the button to start navigation to the journey's destination will be visible.
     - When tapping a stop in the trip details view, it will open the list of departures at this stop.

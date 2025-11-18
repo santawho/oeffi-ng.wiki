@@ -264,13 +264,19 @@ führen lassen.
   Weiterhin kann auch aus Google Maps heraus eine Position von der Karte in Öffi durch die Teilen-Funktion genutzt werden.
 - Anzeige der **Landkarten** ist nun auch **im Portrait-Modus** möglich.
   Dazu gibt es im Action-Bar einen zusätzlichen Button, um die Kartenanzeige ein- und auszuschalten.
+  Außerdem enthält die Karte einen Button, um diese zu schließen. 
 - Die **Pixel-Auflösung der Kartendarstellung** kann in den Einstellungen angepasst werden,
   um mehr oder weniger Details zu sehen, bei gleichzeitiger Veränderung der Schriftgröße in der Karte.
 - **Fahrtrouten** können **in externen Karten-Apps** angezeigt werden.
   Dazu gibt es einen Menüpunkt im Teilen-Menü in der Trip-Detail-Ansicht.
 - Wenn in der Trip-Details-Ansicht das Location-Tracking eingeschaltet ist, werden aus der
   aktuellen Position und der aktuellen Zeit **berechnete Zeiten** in magenta angezeigt,
-  zusätzlichstatt zu den vom Netzwerk-Provider gelieferten Zeiten.
+  zusätzlichstatt zu den vom Netzwerk-Provider gelieferten Zeiten. Die Anzeige erfolgt
+  in zwei Zeilen, kann aber auf eine Zeile verdichtet werden, sofern sich die Zeiten nicht
+  deutlich von den Zeiten vom Netzwerk unterscheiden, und diese Funktion in den Einstellungen
+  aktiviert ist.
+- Durck **Klicken auf die Zeit** bei einem Halt in der **Trip-Details-Ansicht** werden
+  detaillierte Zeitinformationen angezeigt.
 - Durch Klick auf das "H"-Symbol der Abfahrt- oder Ankunft-Haltestelle wird deren
   **Koordinate als Adresse bei der Verbindungssuche** verwendet.
   Dadurch wird nicht die Abfahrt an der Haltestelle erzwungen, sondern ggf. auch ein Fußweg
@@ -284,6 +290,17 @@ führen lassen.
     - Es können damit allerdings nur Adressen gesucht werden, keine Haltestellen.
     - In Public Transport Enabler (PTE) gibt es eine neue Klassenhierarchie.
     - Bisher wurde als einziger Provider Nominatim implementiert.
+- Die **Eingabe der Zeit** und der "Los"-Button bei der Verbindungssuche sind jetzt standardmäßig
+  **oberhalb der Ortseingabe**. Das kann in den Einstellungen rückgängig gemacht werden.
+- Verbesserung der **Datum und Zeiteingabe**:
+  - die Datum- und Zeiteingabe-Dialoge erfordern nicht mehr, Ok zu klicken
+  - wenn Eingabe von Zeit oder Datum erforderlich ist, fragt die App automatisch danach
+  - langes Drücken des Buttons für die Wahl des Zeitmodus schaltet zwischen "jetzt"
+    und "abfahren um ..." um und fragt automatisch nach der Zeit
+- Bei der **Ortseingabe** werden **Buttons** angezeigt zum Auswählen des Standorts, aus Kontakten,
+  aus den Favoriten, und zur Aktivierung der alternativen Suche.
+- Die **Auflösung von Kontaktadressen** funktioniert nun mit allen Netzwerken.
+- Die **Vorschläge bei der Ortssuche** berücksichtigen nun auch die **Favoriten**.
 - **Splash-Screen** explizit hinzugefügt. Dadurch wird er z.B. auch auf MIUI-Geräten unter Android 12 angezeigt.
 - Neue Funktion: **Sprachbefehle**
     - Verfügbar, wenn in den Einstellungen aktiviert, und die Spracherkennung muss auf dem Gerät installiert sein
