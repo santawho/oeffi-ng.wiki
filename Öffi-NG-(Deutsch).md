@@ -242,10 +242,12 @@ führen lassen.
       dies nie, immer, oder nur bei angeschlossenen Kopfhörern (um die Mitreisenden nicht zu stören)
       passieren soll.
     - Die **Lautstärke** bei Ausgabe über den Medienkanal kann einstellbar angehoben werden.
-    - Man kann optional **Reisewecker** aktivieren, wobei man die Anzahl der Minuten
+    - Man kann optional einen **Reisewecker** aktivieren, wobei man die Anzahl der Minuten
       setzt, zu denen der Wecker vor der Abfahrt oder Ankunft an einer Station ausgelöst wird.
       Zusätzlich können Standardzeiten festgelegt werden, für den Beginn der Reise sogar pro einzelner Station.
       Durch diese Standardzeiten werden die Reisewecker bei zukünftigen Reisen automatisch aktiviert.
+    - Es ist möglich, **Ereignis-Benachrichtigungen** ausgeben zu lassen. Diese Funktion wurde vor allem
+      geschaffen, um Navigations-Anweisungen auf **Smart-Watches** anzeigen zu lassen.
     - **mehr Funktionen** in Zukunft **geplant**.
 - In der Trip-Details-Ansicht gibt es eine weitere Funktion zum **Teilen der Reise inklusive einem Link**,
   mit dem der Empfänger diese Reise in Öffi-NG laden und öffnen kann.

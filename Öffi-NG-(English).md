@@ -207,6 +207,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       the alarm will be fired in advance of the departure or arrival at each station.
       Additionally, default times can be set and even for each particular station at the start or a journey.
       These defaults will automatically activate the alarm on future journeys.
+    - It is possible to issue event notifications. This function was foremost created, in order
+      to output navigation instructions on smart watches.
     - more functions to come in the future.
 - The trip details view has a new function to share the itinerary including a link,
   that can be used by the recipient to load an open the journey in Öffi-NG.
