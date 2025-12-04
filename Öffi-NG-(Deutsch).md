@@ -79,6 +79,7 @@ führen lassen.
 - bei HAFAS-basierten Providern (u.a. "DB Regional (HAFAS)", wenn der grundsätzlich noch
   funktionieren würde) **werden die textuellen Zusatzinfos (wieder?) angezeigt**. Das ist ggf. mal durch
   einen API-Change verloren gegangen.
+- bei HAFAS-basierten Providern können die vom **Netzwerk gelieferten Linienfarben** verwenden werden.
 - Es werden **alle Zusatzinfos angezeigt**.
 - Die **Texte werden formatiert**, z.B. mit Überschriften
 - Die **Sprache der Texte** (Störungsmeldungen etc.) bei HAFAS-basierten Providern wird gemäß der
@@ -165,9 +166,15 @@ führen lassen.
 - Die **Suchfunktion** in der Anzeige der **nahegelegenen Haltestellen** wurde geändert, so dass hier
   nun lokal nach der Eingabe gefiltert wird, wobei nicht nur nach Haltestellennamen gesucht werden kann,
   sondern auch nach Linienbezeichnungen, z.B. "U1"
+- Man kann bei der Suche nach nahegelegenen Haltestellen das **Zentrum durch direkte Suche**
+  oder **auf der Karte festlegen**.
+- In den Abfahrtstafeln werden die **Stationsnamen nicht mehr verkürzt**, wenn sie zu lang für das
+  Anzeigefeld sind, sondern werden in weiteren Zeilen fortgesetzt.
+- Diese Version zeigt nun die **Steigangaben in den Abfahrtstafeln** an.
 - In der Auswahl der Favoriten gibt es jetzt die Möglichkeit, einen **neuen Favoriten anzulegen**. und
   dafür nach einer Station zu suchen.
 - Auch **Adressen** können jetzt **als Favorit** gespeichert werden.
+- Man kann **Haltestellen-Favoriten einen Namen geben**, nach welchem auch gesucht werden kann. 
 - In der Anzeige der **Abfahrten einer Haltestelle** gibt es die neuen Buttons "**Lade frühere**"
   und "**Lade spätere**", um frühere bzw. spätere Abfahrten hinzuzufügen.
 - In der Anzeige der **Abfahrten einer Haltestelle** werden entfallende Halte nun angezeigt, und zwar

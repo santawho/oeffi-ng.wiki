@@ -59,6 +59,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The provider "Deutschland-Ticket" is now the default. Being an alias, it essentially is the DB
   Regional provider.
 - HAFAS based providers show additional texts when available (somehow this did not work correctly).
+- HAFAS based providers can now make use of the line colors as delivered by the network provider. 
 - All additional information will be shown now.
 - Additional information will be shown in the language of the user-interface, if available,
   otherwise will fall back to English.
@@ -131,10 +132,16 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Switching from nearby stations to favorite stations does not any longer require to open a menu
   with only one item.
 - The search function in the nearby stations view has changed: it is now a local filter, where you
-  can not only search for stations names, but for line number (e.g. "U1), too. 
+  can not only search for stations names, but for line number (e.g. "U1), too.
+- You can define the center of the nearby stations view by searching for a station or address
+  or by choosing a point on the map.
+- The station names on the departure boards are not truncated any longer, when they do not fit
+  into their respective view field. Instead they are continued on further lines.
+- This version now shows the platforms on the departure boards.
 - Within the favorite station selection dialog it is now possible to add a new favorite by searching
   for it by name.
 - It is now also possible to add an address as favorite.
+- You can assign names to the favorite stations. The new name can be used when searching for stations.
 - The station departure view now comes with "load later" and "load earlier" buttons to show more
   departures in the future or past.
 - The station departure view now shows cancelled departures as striked through. These departures
