@@ -336,6 +336,13 @@ führen lassen.
       - Provider, die auf DB-Web basieren (z.B. Deutschlandticket), unterstützen dies nicht.
         Hier gibt es bei Fahrten mit Zeitzonenwechsel unerwünschte Effekte.
       - Für internationale Fahrten kann z.B. der Provider "Deutsche Bahn International" verwendet werden.
+- Neue Funktion: **Gespeicherte Reisen**
+    - Reisen können in der Trip-Details-Ansicht gespeichert werden.
+    - Navigierte Reisen werden automaticatisch gespeichert.
+    - Gespeicherte Reisen werden in der Verbindungssuche angezeigt.
+    - Gespeicherte Reisen werden nach einer konfigurierbaren Zeit gelöscht.
+    - Die alte Funktion der zuletzt angesehenen Reisen wird standardmäßig nicht mehr angezeigt.
+      Sie kann in den Einstellungen aktiviert werden, und ist weiterhin im Kontextmenü vorhanden.
 - Neue Funktion: **Fahrermodus**
     - Wenn eine Fahrt verfolgt wird, dann wird automatisch die Ortung aktiviert.
     - Wenn eine Fahrt angezeigt wird, wird der Button zum Starten der Navigation bis zur Endhaltestelle angezeigt.

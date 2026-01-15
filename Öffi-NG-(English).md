@@ -294,6 +294,13 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
         - Providers based on DB-Web (eg. Deutschlandticket), do not support this.
           There will be unexpected effects for journeys crossing timezone boundaries.
         - International journeys are supported by the provider "Deutsche Bahn International".
+- New application function: bookmarked trips
+    - Trips can be bookmarked from the trip details view.
+    - Navigated trips are bookmarked automatically.
+    - Bookmarked trips are show on the directions search page.
+    - Bookmarked trips get deleted after a configurable time.
+    - The legacy function of last visited trip is not shown by default.
+      May be enabled by preference option, and is still available on context menu.
 - New application function: Drivers' Mode
     - Location tracking will be activated automatically when showing a journey.
     - When showing a journey, the button to start navigation to the journey's destination will be visible.
