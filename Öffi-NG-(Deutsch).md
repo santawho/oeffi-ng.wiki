@@ -80,6 +80,7 @@ führen lassen.
   funktionieren würde) **werden die textuellen Zusatzinfos (wieder?) angezeigt**. Das ist ggf. mal durch
   einen API-Change verloren gegangen.
 - bei HAFAS-basierten Providern können die vom **Netzwerk gelieferten Linienfarben** verwenden werden.
+- Option zur **Fahrradmitnahme** zu den HAFAS-basierten Providern hinzugefügt
 - Es werden **alle Zusatzinfos angezeigt**.
 - Die **Texte werden formatiert**, z.B. mit Überschriften
 - Die **Sprache der Texte** (Störungsmeldungen etc.) bei HAFAS-basierten Providern wird gemäß der
@@ -157,6 +158,7 @@ führen lassen.
 - Fix: **Gehzeiten** für den **Provider VRS** werden jetzt **korrekt** behandelt.
 - Der **Produktfilter** wird **pro Netzwerk** gespeichert. Dieser wird nun **auch bei der Verbindungssuche**
   geladen und gespeichert. **Auch bei** Abfahrtsanzeige einer **einzelnen Station** wird er berücksichtigt.
+- neue Option in der Verbindungssuche für **Direkt-Verbindungen** (ohne Umsteigen)
 - **Launcher Verknüpfungen** können nun pro Station nicht nur zur Verbindungssuche dorthin erstellt
   werden, sondern auch **zum Anzeigen der Abfahrten**.
 - Im **Hauptmenü** gibt es den zusätzlichen Punkt "**Haltestellen-Favoriten**". Damit öffnen sich diese,
@@ -348,6 +350,8 @@ führen lassen.
     - Wenn eine Fahrt angezeigt wird, wird der Button zum Starten der Navigation bis zur Endhaltestelle angezeigt.
     - In der Anzeige des Fahrtverlaufs öffnet ein Klick auf eine Station die Anzeige der dortigen Abfahrten.
       Das Kontextmenü kann weiterhin über langes Halten geöffnet werden.
+    - Bei GPS-basierter Prognose werden die Zeiten farbig angezeigt: grün=pünktlich,
+      rot=verspätet, blau=verfrüht 
     - ... weitere in Zukunft ...
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn

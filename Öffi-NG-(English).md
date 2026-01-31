@@ -59,7 +59,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The provider "Deutschland-Ticket" is now the default. Being an alias, it essentially is the DB
   Regional provider.
 - HAFAS based providers show additional texts when available (somehow this did not work correctly).
-- HAFAS based providers can now make use of the line colors as delivered by the network provider. 
+- HAFAS based providers can now make use of the line colors as delivered by the network provider.
+- add bicycle carriage option on HAFAS based providers
 - All additional information will be shown now.
 - Additional information will be shown in the language of the user-interface, if available,
   otherwise will fall back to English.
@@ -125,6 +126,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - VRS provider: fix incorrect walking times.
 - Product filters are now saved on a by-provider basis and consistently used in trip search, nearby
   stations and station departures.
+- new direction search option for direct/no-changeover connections
 - You can now add launcher shortcuts not only for connections from the current location, but also to
   open a list of departures at the station.
 - Additional entry in main menu to directly open the station favorites in order to show the
@@ -306,6 +308,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - When showing a journey, the button to start navigation to the journey's destination will be visible.
     - When tapping a stop in the trip details view, it will open the list of departures at this stop.
       The context menu can still be opened by long tapping.
+    - when showing GPS-based estimated times, the times are coloured accordingly:
+      green=on-time, red=delayed, blue=early
     - ... more in the future ...
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
