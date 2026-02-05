@@ -310,6 +310,9 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       The context menu can still be opened by long tapping.
     - when showing GPS-based estimated times, the times are coloured accordingly:
       green=on-time, red=delayed, blue=early
+    - operations planning: like directions for passengers, but separate application part
+      and optimized for direct connections and specific modes of transportation.
+    - operations navigation: driver navigation from stop to stop.
     - ... more in the future ...
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.

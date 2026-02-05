@@ -351,7 +351,10 @@ führen lassen.
     - In der Anzeige des Fahrtverlaufs öffnet ein Klick auf eine Station die Anzeige der dortigen Abfahrten.
       Das Kontextmenü kann weiterhin über langes Halten geöffnet werden.
     - Bei GPS-basierter Prognose werden die Zeiten farbig angezeigt: grün=pünktlich,
-      rot=verspätet, blau=verfrüht 
+      rot=verspätet, blau=verfrüht
+    - Einsatzplanung: wie Verbindungen für Fahrgäste, jedoch getrennter Anwendungsbereich
+      und optimiert für Direktverbindungen und spezifische Transportmittel.
+    - Einsatzführung: Navigation für Fahrer von Haltestelle zu Haltestelle.
     - ... weitere in Zukunft ...
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
