@@ -243,6 +243,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   times from the network provider. The times are shown on two lines by default, but may be
   shown in compact form on one line, if the times are not significantly different from those
   from the network, and provided that this function has been enabled in the settings.
+- When enabling location tracking in the trip details view, the remaining time and distance
+  are shown for each future arrival.
 - Tapping the time of a stop row in the trip details view shows all available time information
   details.
 - By clicking on the "H"-Symbol of the departure or arrival station, you can use the address of

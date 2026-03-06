@@ -286,6 +286,8 @@ führen lassen.
   in zwei Zeilen, kann aber auf eine Zeile verdichtet werden, sofern sich die Zeiten nicht
   deutlich von den Zeiten vom Netzwerk unterscheiden, und diese Funktion in den Einstellungen
   aktiviert ist.
+- Wenn in der Trip-Details-Ansicht das Location-Tracking eingeschaltet ist, werden
+  zu jeder zukünftigen Ankunft **verbleibende Zeit und Entfernung** angezeigt.
 - Durck **Klicken auf die Zeit** bei einem Halt in der **Trip-Details-Ansicht** werden
   detaillierte Zeitinformationen angezeigt.
 - Durch Klick auf das "H"-Symbol der Abfahrt- oder Ankunft-Haltestelle wird deren
