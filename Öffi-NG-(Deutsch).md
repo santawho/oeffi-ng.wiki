@@ -94,8 +94,10 @@ führen lassen.
 - In den Popup-Menüs zu **Stationen** gibt es den Punkt "**Infoseite öffnen**", falls der Provider einen
   Link bereitstellt. Damit wird im Web-Browser weitere Information über den Bahnhof angezeigt.
   Bisher nur bei "Deutsche Bahn (Web und Movas)".
-- Neuer Produkttyp "Ersatzverkehr" (Zug ersetzt durch Bus), angezeigt durch eigenständige Farbe.
+- Neuer Produkttyp "**Ersatzverkehr**" (Zug ersetzt durch Bus), angezeigt durch eigenständige Farbe.
   Bisher verfügbar bei "Deutsche Bahn (Web und Movas)".
+- Neuer Produkttyp "**Fernbus**".
+  Bisher verfügbar bei "Transitous".
 - Sowohl in der Trip-Details-Ansicht, als auch in der Abfahrtsliste, kann man auf die **Liniennummer
   klicken**. Damit wird der **gesamte Zuglauf angezeigt** (a.k.a. Journey-Anzeige), sofern der Provider
   dies unterstützt. Dies basiert auf einer Erweiterung der Public-Transport-Enabler-Library.
@@ -279,7 +281,8 @@ führen lassen.
 - Die **Pixel-Auflösung der Kartendarstellung** kann in den Einstellungen angepasst werden,
   um mehr oder weniger Details zu sehen, bei gleichzeitiger Veränderung der Schriftgröße in der Karte.
 - **Fahrtrouten** können **in externen Karten-Apps** angezeigt werden.
-  Dazu gibt es einen Menüpunkt im Teilen-Menü in der Trip-Detail-Ansicht.
+  Dazu gibt es Menüpunkte im Teilen-Menü in der Trip-Detail-Ansicht,
+  wobei der Export als GPX oder KML zur Auswahl stehen.
 - Wenn in der Trip-Details-Ansicht das Location-Tracking eingeschaltet ist, werden aus der
   aktuellen Position und der aktuellen Zeit **berechnete Zeiten** in magenta angezeigt,
   zusätzlichstatt zu den vom Netzwerk-Provider gelieferten Zeiten. Die Anzeige erfolgt
@@ -314,6 +317,8 @@ führen lassen.
   aus den Favoriten, und zur Aktivierung der alternativen Suche.
 - Die **Auflösung von Kontaktadressen** funktioniert nun mit allen Netzwerken.
 - Die **Vorschläge bei der Ortssuche** berücksichtigen nun auch die **Favoriten**.
+- **Netzwerke** können als **Favorit** markiert werden.
+- **Linienpläne** können als **Favorit** markiert werden.
 - **Splash-Screen** explizit hinzugefügt. Dadurch wird er z.B. auch auf MIUI-Geräten unter Android 12 angezeigt.
 - Neue Funktion: **Sprachbefehle**
     - Verfügbar, wenn in den Einstellungen aktiviert, und die Spracherkennung muss auf dem Gerät installiert sein
@@ -358,6 +363,22 @@ führen lassen.
       und optimiert für Direktverbindungen und spezifische Transportmittel.
     - Einsatzführung: Navigation für Fahrer von Haltestelle zu Haltestelle.
     - ... weitere in Zukunft ...
+- Neue Funktion: **Backup der Einstellungen**
+    - Die Einstellungen der App können mittels der Backup-Funktion in eine Datei exportiert werden.
+    - Die Einstellungen in der zuvor gespeicherten Datei können in die App zurückgeladen werden.
+- **Neue Netzwerke**:
+    - Üstra
+    - KVB
+    - RMV
+    - TPG
+    - BLS
+    - Rivier
+    - SBM
+    - Motis-basiert:
+      - Transitous 
+      - RNV (durch directions.nwex.de)
+    - Irish Rail
+    - ...
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.

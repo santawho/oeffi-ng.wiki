@@ -72,6 +72,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   by the network.
 - New product type "replacement service" (train replaced by bus), shown with unique color.
   Right now implemented by DB providers only. 
+- New product type "coach".
+  Right now implemented by Transitous provider only.
 - By clicking on a line number in trip details or station departure views, the complete run of the
   train (tram, bus, etc.) is shown including all stops, if the provider supports this.
   This function is based on an extension of the Public-Transport-Enabler library.
@@ -237,7 +239,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - You can adapt the pixel resolution for map views in the settings, thereby showing more or less details,
   while simultaneously changing the font size inside the map.
 - Journey routes can be shown in external map apps.
-  There is an item in the sharing menu on the trip details view.
+  There are items in the sharing menu on the trip details view,
+  where GPX or KML may be chosen as the interchange format.
 - When enabling location tracking in the trip details view, the times will be calculated from
   the current position and the current time and shown in magenta color, additionally to the
   times from the network provider. The times are shown on two lines by default, but may be
@@ -270,6 +273,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   and activate the alternate search function.
 - Contact addresses are now resolved on all network providers.
 - Location suggestions are now taken from the favorites, too.
+- Network providers can now be marked as favorites.
+- Network plans can now be marked as favorites.
 - The splash screen was added explicitly, thereby showing it also e.g. on MIUI devices on Android 12. 
 - New application function: Voice Commands
     - Available, wenn activated in settings, and speech recognition must be installed on the device.
@@ -316,6 +321,22 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       and optimized for direct connections and specific modes of transportation.
     - operations navigation: driver navigation from stop to stop.
     - ... more in the future ...
+- New application function: backup of settings
+    - The settings of the app can be saved to a file using the backup function.
+    - The settings in the backup file can be restored to the app.
+- New network providers:
+    - Üstra
+    - KVB
+    - RMV
+    - TPG
+    - BLS
+    - Rivier
+    - SBM
+    - Motis-based:
+        - Transitous
+        - RNV (by directions.nwex.de)
+    - Irish Rail
+    - ...
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
 - Many fixes for known problems in existing functions.
