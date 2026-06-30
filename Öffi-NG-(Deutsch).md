@@ -378,7 +378,13 @@ führen lassen.
       - Transitous 
       - RNV (durch directions.nwex.de)
     - Irish Rail
+    - search.ch (verbesserte Version der Basis von Transportr)
     - ...
+- Integration des Anschluss-Scores von **Bahn-Vorhersage** (bahnvorhersage.de).
+  In den Einstellungen-Verbindungen kann die Abfrage von **Zusatzinformationen** aktiviert werden.
+  Dadurch werden bei Netzwerk-Providern, die auf den Daten der Deutschen Bahn (DB) basieren,
+  beim Anzeigen der Trip-Details die Anschlussbewertungen von Bahn-Vorhersage geladen und
+  durch einen bei fallender Wahrscheinlichkeit größer werdenden **roten Hintergrund** signalisiert.
 - In "Über Öffi" wird bei Preview-Versionen, wie dieser, ein Link angeboten, über den die aktuelle
   **APK zum Update heruntergeladen** werden kann. Weiterhin werden dort andere Links angepasst, wenn
   erforderlich.

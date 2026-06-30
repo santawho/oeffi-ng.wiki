@@ -336,7 +336,13 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
         - Transitous
         - RNV (by directions.nwex.de)
     - Irish Rail
+    - search.ch (improved version based on Transportr)
     - ...
+- Integration of the connection score from Bahn-Vorhersage (bahnvorhersage.de).
+  You can enable the retrieval of additional information in the "Directions" settings.
+  For network providers based on Deutsche Bahn (DB) data, this causes connection ratings
+  from Bahn-Vorhersage to be loaded when viewing trip details. These are indicated
+  by a red background that intensifies as the probability decreases.
 - With preview versions like this one, "About Öffi" provides a link to download the latest APK. On
   top of that, other links are adapted as required.
 - Many fixes for known problems in existing functions.
