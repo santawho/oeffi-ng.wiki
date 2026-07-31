@@ -371,7 +371,7 @@ führen lassen.
 - Neue Funktion: **Personalisierung von Anwendungs-Resourcen**
     - Eine Properties-Datei kann in die App geladen werden, um die vordefinierten Resource-Werte zu überschreiben,
       wie Strings, Zahlen, Booleans oder Farben.
-    - siehe [Dokumentation](https://github.com/santawho/oeffi-ng/wiki/customization)
+    - siehe [Dokumentation](https://github.com/santawho/oeffi-ng/wiki/Customization)
 - **Neue Netzwerke**:
     - Üstra
     - KVB

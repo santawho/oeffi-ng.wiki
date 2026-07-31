@@ -329,7 +329,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - New application function: customization of application resources
     - load a properties file into the app to override pre-defined resource values,
       such as strings, numbers, booleans and colors.
-  - see [documentation](https://github.com/santawho/oeffi-ng/wiki/customization)
+  - see [documentation](https://github.com/santawho/oeffi-ng/wiki/Customization)
 - New network providers:
     - Üstra
     - KVB
