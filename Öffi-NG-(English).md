@@ -320,10 +320,16 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - operations planning: like directions for passengers, but separate application part
       and optimized for direct connections and specific modes of transportation.
     - operations navigation: driver navigation from stop to stop.
+    - Announcements for the upcoming stops as information for passengers.
+      (The driver's mobile device should be connected to an appropriate loadspeaker)
     - ... more in the future ...
 - New application function: backup of settings
     - The settings of the app can be saved to a file using the backup function.
     - The settings in the backup file can be restored to the app.
+- New application function: customization of application resources
+    - load a properties file into the app to override pre-defined resource values,
+      such as strings, numbers, booleans and colors.
+  - see [documentation](https://github.com/santawho/oeffi-ng/wiki/customization)
 - New network providers:
     - Üstra
     - KVB

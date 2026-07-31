@@ -362,10 +362,16 @@ führen lassen.
     - Einsatzplanung: wie Verbindungen für Fahrgäste, jedoch getrennter Anwendungsbereich
       und optimiert für Direktverbindungen und spezifische Transportmittel.
     - Einsatzführung: Navigation für Fahrer von Haltestelle zu Haltestelle.
+    - Ansage der nächsten Halte während Fahrt zur Information der Fahrgäste.
+      (Das Mobilgerät des Fahrers sollte dafür an einen entsprechenden Lautsprecher angeschlossen werden)
     - ... weitere in Zukunft ...
 - Neue Funktion: **Backup der Einstellungen**
     - Die Einstellungen der App können mittels der Backup-Funktion in eine Datei exportiert werden.
     - Die Einstellungen in der zuvor gespeicherten Datei können in die App zurückgeladen werden.
+- Neue Funktion: **Personalisierung von Anwendungs-Resourcen**
+    - Eine Properties-Datei kann in die App geladen werden, um die vordefinierten Resource-Werte zu überschreiben,
+      wie Strings, Zahlen, Booleans oder Farben.
+    - siehe [Dokumentation](https://github.com/santawho/oeffi-ng/wiki/customization)
 - **Neue Netzwerke**:
     - Üstra
     - KVB
