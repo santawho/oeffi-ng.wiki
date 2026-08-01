@@ -24,7 +24,10 @@ The file must be a valid Java properties file. That is:
 Each _name_ must be the name of a resource value defined by the app's source code.
 
 The _value_ associated with a name must be formatted according to the respective resource type,
-e.g. if the name defined a color in the app's resources, then the value must be formatted like `#804ac9`
+e.g. if the name defined a color in the app's resources, then the value must be formatted like `#804ac9` .
+
+In order to support specific colors for day und night mode, you can specify 2 color values
+separated by a comma, where the first one is used for day mode and the second one for night mode.
 
 # Resource Names
 
