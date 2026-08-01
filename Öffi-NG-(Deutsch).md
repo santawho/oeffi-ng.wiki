@@ -149,6 +149,7 @@ führen lassen.
   nun direkt die interne Karte geöffnet und auf den relevanten Bereich gezoomt. Das Kontextmenü
   zum Öffnen der externen oder auch internen Karte öffnet sich durch langes Halten des Symbols.
 - In Trip-Details werden die **Ortsnamen angezeigt**, wenn ein Bus über verschiedene Orte fährt.
+- In der **Perlenschnur** in Trip-Details wird der aktuelle Ort hervorgehoben.
 - In der Liste der früheren Verbindungsanfragen wird auch die **Via-Station gespeichert**.
 - Einträge in der Liste der **früheren Verbindungsanfragen** können gelöscht oder als Favorit markiert werden,
   indem sie nach links oder rechts **gewischt werden**.

@@ -86,7 +86,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The reload button in the trip overview display is now functional.
 - Wherever there is a reload button, you can now also use the swipe to refresh gesture. 
 - The preferences in the "direction" section now feature an additional checkmark for
-  travelling with a bicycle. This will show additional information, useful if you want to
+  traveling with a bicycle. This will show additional information, useful if you want to
   carry a bicycle on public transport.
 - There is a new setting to disable the use of network specific line colors.
 - The preferences in the "direction" section now feature an additional setting for
@@ -100,11 +100,11 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - The trip overview shows the (lowest available) fare price for each trip at the top.
 - The trip overview shows an indicator for each trip at the top, whether all public transport legs
   either are wheelchair accessible or permit bicycle carriage. These indicators are only shown when
-  the respective mode of travelling is configured in the preferences.
+  the respective mode of traveling is configured in the preferences.
 - The trip details view shows the duration for each public transportation leg.
 - The trip details view shows indicators for each public transport leg, whether they are
   wheelchair accessible or permit bicycle carriage. These indicators are only shown when
-  the respective mode of travelling is configured in the preferences.
+  the respective mode of traveling is configured in the preferences.
 - The trip details view now includes a textual evaluation for each transfer, e.g. with remaining
   time etc. There also is information about when the transfer is on the same platform.
   The walk icons reflect the required "speed".
@@ -119,6 +119,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
   focussing on the relevant area. The context menu may still be opened by long tapping to open
   the external or internal map.
 - The trip details view shows names of towns and villages when a bus iterates different localities.
+- The pearl line in the trip details view highlights the current location.
 - The via station is saved in the query history.
 - Entries from the query history can be removed or marked as favorite by swiping left or right.
 - When removing all entries from the query history the user can decide, whether really all
@@ -136,11 +137,11 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Switching from nearby stations to favorite stations does not any longer require to open a menu
   with only one item.
 - The search function in the nearby stations view has changed: it is now a local filter, where you
-  can not only search for stations names, but for line number (e.g. "U1), too.
+  can not only search for stations names, but for line number (e.g. "U1"), too.
 - You can define the center of the nearby stations view by searching for a station or address
   or by choosing a point on the map.
 - The station names on the departure boards are not truncated any longer, when they do not fit
-  into their respective view field. Instead they are continued on further lines.
+  into their respective view field. Instead, they are continued on further lines.
 - This version now shows the platforms on the departure boards.
 - Within the favorite station selection dialog it is now possible to add a new favorite by searching
   for it by name.
@@ -148,7 +149,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - You can assign names to the favorite stations. The new name can be used when searching for stations.
 - The station departure view now comes with "load later" and "load earlier" buttons to show more
   departures in the future or past.
-- The station departure view now shows cancelled departures as striked through. These departures
+- The station departure view now shows canceled departures as striked through. These departures
   can be hidden from the view via a toggle button.
 - The station departure view now makes the equivalent stations selectable.
 - You can change from the station departure view to the nearby departures using the new "radar" button,
@@ -195,7 +196,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - There is a new menu entry "Alternative Connections from here" in the menu at the names of each
       station passed along the route. This opens a new trip search from this station with the
       estimated arrival time at the station. Usually the train already planned will be found and
-      suggested again. It is marked by a red frame. You can now browser the new suggestions and
+      suggested again. It is marked by a red frame. You can now browse the new suggestions and
       eventually start a new navigation on the alternative route. Then there will be 2 active
       navigator windows und you can close the one for the route you will not travel any longer.
     - The navigator is also shown on the lock screen, then automatically showing the next navigation
@@ -219,7 +220,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       Additionally, default times can be set and even for each particular station at the start or a journey.
       These defaults will automatically activate the alarm on future journeys.
     - It is possible to issue event notifications. This function was foremost created, in order
-      to output navigation instructions on smart watches.
+      to output navigation instructions on smartwatches.
     - more functions to come in the future.
 - The trip details view has a new function to share the itinerary including a link,
   that can be used by the recipient to load an open the journey in Öffi-NG.
@@ -232,7 +233,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - The app now uses adaptive icons instead of the legacy ones. Additionally, there are monochrome icons,
       which are used by the Pixel launcher to show themed icons.
 - Using a location from map applications like Locus (using the share function) is now working (again).
-  Furthermore sharing a location from Google Maps is now possible, too.
+  Furthermore, sharing a location from Google Maps is now possible, too.
 - It is now possible to show maps in portrait mode, too.
   There is a new button in the action bar to toggle the map on or off.
   There is a new button in the map to close it.
@@ -298,7 +299,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
         - Location: timestamps, which have been delivered by the network and include specific timezone information,
           will be shown with that.
           This is especially useful for journeys crossing timezone boundaries.
-          This is the new default behaviour.
+          This is the new default behavior.
     - In order to utilize location-based timestamps, this must be supported by the network provider.
         - Providers based on DB-Web (eg. Deutschlandticket), do not support this.
           There will be unexpected effects for journeys crossing timezone boundaries.
