@@ -45,4 +45,5 @@ trip_details_title = My Trip
 #navigation_event_speak_nav_start = Let's go
 ```
 
-.
+You may also create a template file containing all value defined by the app
+using the appropriate built-in function.
