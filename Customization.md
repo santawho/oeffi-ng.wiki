@@ -1,6 +1,15 @@
 A properties file may be loaded into the app to override pre-defined resource values,
 such as strings, numbers, booleans and colors.
 
+### Disclaimer
+__*Due to the way the Android framework behaves
+when loading and resolving XML resources,
+this customization method will not be able to affect
+resources used in layouts and drawables.
+As these make up 80% of the rendered user interface,
+the mileage of this customization method is very low.
+Sorry.*__
+
 # Steps
 
 - Prepare a text file (*.txt) where you define the names and values to be overridden.
