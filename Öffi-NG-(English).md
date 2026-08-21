@@ -224,6 +224,9 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - more functions to come in the future.
 - The trip details view has a new function to share the itinerary including a link,
   that can be used by the recipient to load an open the journey in Öffi-NG.
+- You can share a trip from the original provider's app to Öffi by using the
+  social sharing function of that app.
+  Right now, this works with Deutsche Bahn using their app "DB Navigator".
 - The handling of the app icons has been modernized:
     - Just the icon of the trip search function is shown in the launcher.
       The existence of 3 icons had confused many users, because this concept of Android is not well known.
@@ -321,8 +324,9 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - operations planning: like directions for passengers, but separate application part
       and optimized for direct connections and specific modes of transportation.
     - operations navigation: driver navigation from stop to stop.
-    - Announcements for the upcoming stops as information for passengers.
+    - Announcements for the upcoming stops, line and destination as information for passengers.
       (The driver's mobile device should be connected to an appropriate loadspeaker)
+    - Operation alarms: remind the driver about upcoming operations
     - ... more in the future ...
 - New application function: backup of settings
     - The settings of the app can be saved to a file using the backup function.

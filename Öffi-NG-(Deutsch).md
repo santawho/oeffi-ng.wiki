@@ -263,6 +263,9 @@ führen lassen.
     - **mehr Funktionen** in Zukunft **geplant**.
 - In der Trip-Details-Ansicht gibt es eine weitere Funktion zum **Teilen der Reise inklusive einem Link**,
   mit dem der Empfänger diese Reise in Öffi-NG laden und öffnen kann.
+- **Reisen** aus der eigenen App eines Fahrplananbieters können von dort **an Öffi übergeben** werden,
+  indem die Reise von dort geteilt wird, und als Ziel-App Öffi angegeben wird.
+  Das ist bisher für die Deutsche Bahn realisiert, wenn man die Reise vom "DB Navigator" aus teilt.
 - Das **Handling der App-Icons** wurde neu gestaltet:
     - Nur noch das Icon für die Verbindungssuche wird im Launcher angezeigt.
       Das Vorhandensein von 3 Icons hatte Nutzer verwirrt, weil dieses Android-Konzept allgemein
@@ -360,11 +363,12 @@ führen lassen.
       Das Kontextmenü kann weiterhin über langes Halten geöffnet werden.
     - Bei GPS-basierter Prognose werden die Zeiten farbig angezeigt: grün=pünktlich,
       rot=verspätet, blau=verfrüht
-    - Einsatzplanung: wie Verbindungen für Fahrgäste, jedoch getrennter Anwendungsbereich
+    - **Einsatzplanung**: wie Verbindungen für Fahrgäste, jedoch getrennter Anwendungsbereich
       und optimiert für Direktverbindungen und spezifische Transportmittel.
-    - Einsatzführung: Navigation für Fahrer von Haltestelle zu Haltestelle.
-    - Ansage der nächsten Halte während Fahrt zur Information der Fahrgäste.
+    - **Einsatzführung**: Navigation für Fahrer von Haltestelle zu Haltestelle.
+    - **Ansage** der nächsten Halte, Linie und Richtung während Fahrt zur Information der Fahrgäste.
       (Das Mobilgerät des Fahrers sollte dafür an einen entsprechenden Lautsprecher angeschlossen werden)
+    - **Einsatzalarme**: der Fahrer wird an demnächst beginnende Fahrten per Wecker erinnert.
     - ... weitere in Zukunft ...
 - Neue Funktion: **Backup der Einstellungen**
     - Die Einstellungen der App können mittels der Backup-Funktion in eine Datei exportiert werden.
