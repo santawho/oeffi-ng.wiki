@@ -322,6 +322,7 @@ führen lassen.
 - Die **Auflösung von Kontaktadressen** funktioniert nun mit allen Netzwerken.
 - Die **Vorschläge bei der Ortssuche** berücksichtigen nun auch die **Favoriten**.
 - **Netzwerke** können als **Favorit** markiert werden.
+- Beim **Auswählen des Netzwerks** kann ein Text zum **Filtern** der Liste eingegeben werden.
 - **Linienpläne** können als **Favorit** markiert werden.
 - **Splash-Screen** explizit hinzugefügt. Dadurch wird er z.B. auch auf MIUI-Geräten unter Android 12 angezeigt.
 - Neue Funktion: **Sprachbefehle**

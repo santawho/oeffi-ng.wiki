@@ -278,6 +278,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Contact addresses are now resolved on all network providers.
 - Location suggestions are now taken from the favorites, too.
 - Network providers can now be marked as favorites.
+- When choosing a new network provider, the list can be filtered search text
 - Network plans can now be marked as favorites.
 - The splash screen was added explicitly, thereby showing it also e.g. on MIUI devices on Android 12. 
 - New application function: Voice Commands
