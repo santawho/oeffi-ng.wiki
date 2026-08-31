@@ -280,6 +280,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Network providers can now be marked as favorites.
 - When choosing a new network provider, the list can be filtered search text
 - Network plans can now be marked as favorites.
+- Network plans can be loaded as PDFs.
+  This removes the requirement to convert them into PNG format first.
 - The splash screen was added explicitly, thereby showing it also e.g. on MIUI devices on Android 12. 
 - New application function: Voice Commands
     - Available, wenn activated in settings, and speech recognition must be installed on the device.

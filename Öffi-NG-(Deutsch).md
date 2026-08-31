@@ -324,6 +324,8 @@ führen lassen.
 - **Netzwerke** können als **Favorit** markiert werden.
 - Beim **Auswählen des Netzwerks** kann ein Text zum **Filtern** der Liste eingegeben werden.
 - **Linienpläne** können als **Favorit** markiert werden.
+- **Linienpläne** können als **PDF** geladen werden.
+  Eine vorherige Umwandlung in PNG-Format ist somit nicht mehr notwendig.
 - **Splash-Screen** explizit hinzugefügt. Dadurch wird er z.B. auch auf MIUI-Geräten unter Android 12 angezeigt.
 - Neue Funktion: **Sprachbefehle**
     - Verfügbar, wenn in den Einstellungen aktiviert, und die Spracherkennung muss auf dem Gerät installiert sein
