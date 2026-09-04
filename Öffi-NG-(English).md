@@ -338,6 +338,14 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
     - load a properties file into the app to override pre-defined resource values,
       such as strings, numbers, booleans and colors.
   - see [documentation](https://github.com/santawho/oeffi-ng/wiki/Customization)
+- New application function: show nearby services taking the pedestrian access into account
+    - In the view of the nearby stops there is a new presentation mode,
+      which is activated using the pedestrian icon.
+    - This view shows the departures found at the nearby stops grouped by services.
+      The departures within each service group are sorted by the time you have to leave
+      for the walk from the current search point in order to catch the departure.
+    - You may understand this view as the walk-departures from the current search point,
+      and thereby see the current search point as a virtual pedestrian station.
 - New network providers:
     - Üstra
     - KVB

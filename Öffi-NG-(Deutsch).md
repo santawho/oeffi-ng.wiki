@@ -380,6 +380,15 @@ führen lassen.
     - Eine Properties-Datei kann in die App geladen werden, um die vordefinierten Resource-Werte zu überschreiben,
       wie Strings, Zahlen, Booleans oder Farben.
     - siehe [Dokumentation](https://github.com/santawho/oeffi-ng/wiki/Customization)
+- Neue Funktion: **Fahrten in der Nähe** unter Berücksichtigung der Erreichbarkeit zu Fuß
+    - In der Ansicht der nahegelegenen Haltestellen gibt es nun eine weitere Dartstellungsweise.
+      Diese wird durch das **Fußgängersymbol** aktiviert.
+    - In dieser Ansicht werden die an den nahegelegenen Haltestellen gefundenen Abfahrten
+      nach **Fahrten gruppiert** und innerhalb der Fahrtgruppe nach der Zeit sortiert,
+      zu der man spätestens **vom aktuellen Suchpunkt zu Fuß losgehen** muss, um die Abfahrt
+      zu erreichen.
+    - Man kann diese Ansicht also auch als Zu-Fuß-Abgänge vom gewählten Suchpunkt verstehen,
+      und somit den Suchpunkt als **virtuelle Fußgänger-Haltestelle**.
 - **Neue Netzwerke**:
     - Üstra
     - KVB
