@@ -1,4 +1,4 @@
-Dies ist eine erweiterte Version der Android-App *Öffi -- Der König des Fahrplandschungels* (
+![Öffi NG Logo](images/ic_oeffi_ng_logo.svg) Dies ist eine erweiterte Version der Android-App *Öffi -- Der König des Fahrplandschungels* (
 siehe <https://oeffi.schildbach.de/> und <https://gitlab.com/oeffi/oeffi>) von Andreas Schildbach,
 die unten genannte Änderungen enthält.
 

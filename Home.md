@@ -1,4 +1,4 @@
-# Öffi NG - Öffi Next Generation
+# ![Öffi NG Logo](images/ic_oeffi_ng_logo.svg) Öffi NG - Öffi Next Generation
 
 This is a fork of **Öffi – The King of Public Transit!** from https://gitlab.com/oeffi/oeffi.
 
