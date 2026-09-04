@@ -1,6 +1,6 @@
-![Öffi NG Logo](images/ic_oeffi_ng_logo.svg) This is an enhanced Version of the Android App *Öffi -- King of the Time-table djungle* (
+| ![Öffi NG Logo](images/ic_oeffi_ng_logo.svg) | This is an enhanced Version of the Android App *Öffi -- King of the Time-table djungle* (
 see <https://oeffi.schildbach.de/> and <https://gitlab.com/oeffi/oeffi>) by Andreas Schildbach, with
-the changes listed below.
+the changes listed below. |
 
 ## Discussions
 
