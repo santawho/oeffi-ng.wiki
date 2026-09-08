@@ -382,7 +382,7 @@ führen lassen.
       wie Strings, Zahlen, Booleans oder Farben.
     - siehe [Dokumentation](https://github.com/santawho/oeffi-ng/wiki/Customization)
 - Neue Funktion: **Fahrten in der Nähe** unter Berücksichtigung der Erreichbarkeit zu Fuß
-    - In der Ansicht der nahegelegenen Haltestellen gibt es nun eine weitere Dartstellungsweise.
+    - In der Ansicht der nahegelegenen Haltestellen gibt es nun eine weitere Darstellungsweise.
       Diese wird durch das **Fußgängersymbol** aktiviert.
     - In dieser Ansicht werden die an den nahegelegenen Haltestellen gefundenen Abfahrten
       nach **Fahrten gruppiert** und innerhalb der Fahrtgruppe nach der Zeit sortiert,
