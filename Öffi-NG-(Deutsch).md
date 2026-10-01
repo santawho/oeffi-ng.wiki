@@ -193,7 +193,8 @@ führen lassen.
 - Beim Öffnen der Anzeige der **Abfahrten einer Haltestelle** aus der Trip-Details-Ansicht werden
   nun die Abfahrten angezeigt, **die nach der Zeit der Ankunft stattfinden**
   statt denen zur Zeit der Abfrage ("jetzt").
-- In der Anzeige der Abfahrten, werden die Ortsnamen bei Zielen angezeigt, die außerhalb des Abfahrtsortes liegen. 
+- In der Anzeige der Abfahrten, werden die Ortsnamen bei Zielen angezeigt, die außerhalb des Abfahrtsortes liegen.
+- Es können nicht nur die Abfahrten angezeigt werden, sondern auch die **Ankünfte an einer Haltestelle**.
 - In der Trip-Details-Ansicht gibt es zusätzlich den Menüpunkt zum Anzeigen **nahegelegener Abfahrten**.
 - Bei der **Suche nach Haltestellen** bzw. Orten wird nun eine **Filteroption** angeboten, so dass man die
   gefundenen Treffer nach Haltestellen, Adressen oder POIs filtern kann. Allerdings muss dies vom Anbieter
@@ -390,6 +391,12 @@ führen lassen.
       zu erreichen.
     - Man kann diese Ansicht also auch als Zu-Fuß-Abgänge vom gewählten Suchpunkt verstehen,
       und somit den Suchpunkt als **virtuelle Fußgänger-Haltestelle**.
+- Neue Funktion: **Fahrzeuginformation**
+    - Diese Funktion ist auch bekannt als "Wagenreihung"
+    - Aus der Trip-Details-Ansicht können die Informationen über Fahrzeuge
+      und deren Halteorte am Bahnsteig der jeweiligen Einsteigshalte angezeigt werden.
+    - Die Verfügbarkeit der Funktion ist abhängig vom Netzwerk-Provider.
+      Bisher nur für Provider die auf DB-Web basieren.
 - **Neue Netzwerke**:
     - Üstra
     - KVB

@@ -158,6 +158,7 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - When opening the station departure view from the trip details view, it now shows departures after
   the arrival time, instead of the time of the request ("now").
 - The station departure view now shows place names of destinations which are outside the stations place.
+- It is now possible to show arrivals at a station.
 - The trip details view additionally provides a menu item to show nearby departures.
 - When searching for stations or locations, Öffi now offers options to filerthe results for stations,
   addresses or POIs. Caveat: this must be supported by the network provider.
@@ -347,6 +348,12 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       for the walk from the current search point in order to catch the departure.
     - You may understand this view as the walk-departures from the current search point,
       and thereby see the current search point as a virtual pedestrian station.
+- New application function: vehicle information
+    - This function is also known as "train formation (or composition)"
+    - From the trip details view you can show informationen about the vehicles
+      and their stop-points along the platform for the boarding stations.
+    - Availability of this function depends on the network provider.
+      Right now only for providers based on DB-Web.
 - New network providers:
     - Üstra
     - KVB
