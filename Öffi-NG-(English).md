@@ -367,6 +367,10 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
         - RNV (by directions.nwex.de)
     - Irish Rail
     - search.ch (improved version based on Transportr)
+    - Open Journey Planner basiert:
+        - Swiss Open Transport Data (requires personal access token)
+        - oev-info.ch (Swiss Open Transport Data with site token)
+        - BLS
     - ...
 - Integration of the connection score from Bahn-Vorhersage (bahnvorhersage.de).
   You can enable the retrieval of additional information in the "Directions" settings.

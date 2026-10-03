@@ -410,6 +410,10 @@ führen lassen.
       - RNV (durch directions.nwex.de)
     - Irish Rail
     - search.ch (verbesserte Version der Basis von Transportr)
+    - Open Journey Planner basiert:
+      - Swiss Open Transport Data (erfordert persönliches Access-Token)
+      - oev-info.ch (Swiss Open Transport Data mit Site-Token)
+      - BLS
     - ...
 - Integration des Anschluss-Scores von **Bahn-Vorhersage** (bahnvorhersage.de).
   In den Einstellungen-Verbindungen kann die Abfrage von **Zusatzinformationen** aktiviert werden.
