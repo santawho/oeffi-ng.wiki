@@ -354,6 +354,14 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       and their stop-points along the platform for the boarding stations.
     - Availability of this function depends on the network provider.
       Right now only for providers based on DB-Web.
+- New application function: rate limiting
+    - the Public-Transport-Enabler library now has a local rate limiting
+      for the amount of requests sent to the information server.
+- New application function: network statistics
+    - it is now possible to show statistics about the amount of requests sent
+      to the information server
+    - it will also show the state of the active rate limits
+    - the function has to be enabled in the settings
 - New network providers:
     - Üstra
     - KVB

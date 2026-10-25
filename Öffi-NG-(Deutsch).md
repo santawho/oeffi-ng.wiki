@@ -397,6 +397,13 @@ führen lassen.
       und deren Halteorte am Bahnsteig der jeweiligen Einsteigshalte angezeigt werden.
     - Die Verfügbarkeit der Funktion ist abhängig vom Netzwerk-Provider.
       Bisher nur für Provider die auf DB-Web basieren.
+- Neue Funktion: **Rate-Limiting**
+    - in der Public-Transport-Enabler Library gibt es nun eine lokale Begrenzung der
+      Menge der Anfragen an den Auskunfts-Server.
+- Neue Funktion: **Netzwerk-Statistik**
+    - es ist möglich die Anzahl der Anfragen an den Auskunfts-Server anzuzeigen
+    - außerdem werden die aktiven Rate-Limits angezeigt inkl. eines Messbalkens
+    - dazu muss die Funktion in den Einstellungen aktiviert werden.
 - **Neue Netzwerke**:
     - Üstra
     - KVB
