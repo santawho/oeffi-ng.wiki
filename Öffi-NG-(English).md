@@ -272,6 +272,8 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
 - Network plans can be loaded as PDFs.
   This removes the requirement to convert them into PNG format first.
 - The splash screen was added explicitly, thereby showing it also e.g. on MIUI devices on Android 12. 
+- The storage location for cache (like map-tiles) and additional files such as network plans
+  can be moved from internal to shared external sd-card
 - New application function: Voice Commands
     - Available, wenn activated in settings, and speech recognition must be installed on the device.
     - When opening the main menu, the device listens for speech input.
@@ -349,6 +351,10 @@ Changes in this App as compared to <https://oeffi.schildbach.de/changelog.html>
       to the information server
     - it will also show the state of the active rate limits
     - the function has to be enabled in the settings
+- New application function: custom font
+    - The font used by the app can be customized by loading a font file.
+    - The user can select, unpack and install font files downloaded as ZIP files
+      downloaded from Google Fonts.
 - New network providers:
     - Üstra
     - KVB

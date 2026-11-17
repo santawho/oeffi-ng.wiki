@@ -315,6 +315,8 @@ Du musst Obtainium verwenden!**
 - **Linienpläne** können als **PDF** geladen werden.
   Eine vorherige Umwandlung in PNG-Format ist somit nicht mehr notwendig.
 - **Splash-Screen** explizit hinzugefügt. Dadurch wird er z.B. auch auf MIUI-Geräten unter Android 12 angezeigt.
+- Der **Speicherort** für den Cache (wie Kartenkacheln) und zusätzliche Dateien wie Netzwerkpläne
+  kann vom internen Speicher auf den **gemeinsam genutzten** externen (SD-Karte) verschoben werden.
 - Neue Funktion: **Sprachbefehle**
     - Verfügbar, wenn in den Einstellungen aktiviert, und die Spracherkennung muss auf dem Gerät installiert sein
     - Wird das Hauptmenü geöffnet, dann horcht das Gerät auf eine Spracheingabe.
@@ -390,6 +392,10 @@ Du musst Obtainium verwenden!**
     - es ist möglich die Anzahl der Anfragen an den Auskunfts-Server anzuzeigen
     - außerdem werden die aktiven Rate-Limits angezeigt inkl. eines Messbalkens
     - dazu muss die Funktion in den Einstellungen aktiviert werden.
+- Neue Funktion: **Benutzerdefinierte Schriftart**
+    - Die in der App verwendete Schriftart kann durch Laden einer Font-Datei angepasst werden
+    - Schriftarten, die als ZIP-Datei von Google-Fonts heruntergeladen wurden,
+      können ausgewählt, entpackt und installiert werden. 
 - **Neue Netzwerke**:
     - Üstra
     - KVB
